@@ -1,0 +1,61 @@
+name: Wechat Dest Version
+
+on:
+  schedule:
+    # 北京时间 03:17（UTC 19:17），避开整点高峰
+    - cron: '17 19 * * *'
+    # 北京时间 15:17（UTC 07:17），避开整点高峰
+    - cron: '17 7 * * *'
+  workflow_dispatch:
+    inputs:
+      force_release:
+        description: '强制创建 Release（忽略版本检查）'
+        type: boolean
+        default: false
+
+jobs:
+  save_new_wechat:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check new version and push
+        env: 
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE_RELEASE: ${{ github.event.inputs.force_release }}
+        run: python3 ./scripts/destVersionForMac.py
+
+      - name: Generate release cache
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const releases = await github.paginate(github.rest.repos.listReleases, {
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              per_page: 100,
+            });
+            fs.writeFileSync('releases.json', `${JSON.stringify(releases, null, 2)}\n`);
+
+      - name: Commit release cache
+        run: |
+          git add releases.json
+          if git diff --cached --quiet -- releases.json; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update release cache"
+          git push
+
+      - name: Keep repository active
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/last-check
+          git add .github/last-check
+          git commit -m "chore: keep-alive $(date -u +%Y-%m-%d)" || true
+          git push
