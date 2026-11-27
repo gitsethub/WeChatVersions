@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeChat Mac Versions | 微信 macOS 历史版本</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #0d1117;
+            --bg-secondary: #161b22;
+            --bg-tertiary: #21262d;
+            --text-primary: #c9d1d9;
+            --text-secondary: #8b949e;
+            --accent-green: #3fb950;
+            --accent-blue: #58a6ff;
+            --accent-purple: #bc8cff;
+            --accent-orange: #f85149;
+            --border-color: #30363d;
+            --glow-green: rgba(63, 185, 80, 0.3);
+            --glow-blue: rgba(88, 166, 255, 0.3);
+            --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace;
+        }
+
+        body {
+            font-family: var(--font-mono);
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            min-height: 100vh;
+            padding: 0;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* 终端背景效果 */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background:
+                repeating-linear-gradient(
+                    0deg,
+                    transparent,
+                    transparent 2px,
+                    rgba(48, 54, 61, 0.03) 2px,
+                    rgba(48, 54, 61, 0.03) 4px
+                );
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        /* 扫描线效果 */
+        body::after {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: linear-gradient(
+                90deg,
+                transparent,
+                var(--accent-green),
+                transparent
+            );
+            animation: scanline 3s linear infinite;
+            z-index: 1000;
+            pointer-events: none;
+        }
+
+        @keyframes scanline {
+            0% { transform: translateY(0); opacity: 0; }
+            50% { opacity: 1; }
+            100% { transform: translateY(100vh); opacity: 0; }
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* 头部终端风格 */
+        header {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent-green), var(--accent-blue), var(--accent-purple));
+            animation: shimmer 2s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.5; }
+            50% { opacity: 1; }
+        }
+
+        .terminal-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            font-size: 0.9rem;
+        }
+
+        .terminal-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .dot-red { background: var(--accent-orange); }
+        .dot-yellow { background: #f1e05a; }
+        .dot-green { background: var(--accent-green); }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, var(--accent-green), var(--accent-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0 0 30px var(--glow-green);
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+
+        .header-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .link-btn {
+            padding: 8px 16px;
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            color: var(--text-primary);
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .link-btn:hover {
+            border-color: var(--accent-blue);
+            background: var(--bg-secondary);
+            box-shadow: 0 0 10px var(--glow-blue);
+        }
+
+        .link-btn::before {
+            content: '$ ';
+            color: var(--accent-green);
+        }
+
+        /* 统计信息 */
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 3px;
+            background: var(--accent-green);
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            margin-bottom: 5px;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--accent-green);
+        }
+
+        /* 加载状态 */
+        .loading {
+            text-align: center;
+            padding: 60px 20px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+        }
+
+        .loading-text {
+            color: var(--accent-blue);
+            font-size: 1rem;
+            margin-top: 20px;
+        }
+
+        .terminal-loader {
+            display: inline-block;
+            font-family: var(--font-mono);
+        }
+
+        .terminal-loader::after {
+            content: '█';
+            animation: blink 1s step-end infinite;
+            color: var(--accent-green);
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        /* 错误提示 */
+        .error {
+            background: var(--bg-secondary);
+            border: 1px solid var(--accent-orange);
+            border-radius: 8px;
+            padding: 20px;
+            color: var(--accent-orange);
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .error::before {
+            content: 'ERROR: ';
+            font-weight: 700;
+        }
+
+        /* 版本列表 */
+        .versions-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .version-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .version-card:hover {
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 20px var(--glow-blue);
+        }
+
+        .version-header {
+            background: var(--bg-tertiary);
+            padding: 15px 20px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .version-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .version-tag {
+            color: var(--accent-blue);
+            font-family: var(--font-mono);
+        }
+
+        .version-date {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .badge {
+            padding: 4px 10px;
+            background: var(--accent-green);
+            color: var(--bg-primary);
+            border-radius: 4px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 5px var(--glow-green); }
+            50% { box-shadow: 0 0 15px var(--glow-green); }
+        }
+
+        .version-body {
+            padding: 20px;
+        }
+
+        .version-info {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 15px;
+            margin-bottom: 20px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            font-family: var(--font-mono);
+            white-space: pre-wrap;
+            overflow-x: auto;
+        }
+
+        .version-info::before {
+            content: '> ';
+            color: var(--accent-green);
+        }
+
+        /* 包列表 */
+        .packages-section {
+            margin-top: 20px;
+        }
+
+        .packages-title {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .packages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+
+        .package-card {
+            background: var(--bg-tertiary);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 15px;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .package-card:hover {
+            border-color: var(--accent-green);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px var(--glow-green);
+        }
+
+        .package-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .package-name {
+            font-weight: 600;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            font-family: var(--font-mono);
+        }
+
+        .package-size {
+            color: var(--text-secondary);
+            font-size: 0.75rem;
+        }
+
+        .package-download {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            background: var(--accent-green);
+            color: var(--bg-primary);
+            text-decoration: none;
+            text-align: center;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: all 0.2s ease;
+            border: none;
+            cursor: pointer;
+            font-family: var(--font-mono);
+        }
+
+        .package-download:hover {
+            background: var(--accent-blue);
+            box-shadow: 0 0 15px var(--glow-blue);
+        }
+
+        .package-download::before {
+            content: '↓ ';
+        }
+
+        .package-type {
+            display: inline-block;
+            padding: 2px 8px;
+            background: var(--bg-primary);
+            color: var(--accent-purple);
+            border-radius: 3px;
+            font-size: 0.7rem;
+            margin-top: 8px;
+            font-family: var(--font-mono);
+        }
+
+        /* 空状态 */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-secondary);
+        }
+
+        .empty-state::before {
+            content: '> ';
+            color: var(--accent-green);
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+            }
+
+            .version-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .packages-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* 滚动条样式 */
+        ::-webkit-scrollbar {
+            width: 10px;
+            height: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-primary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--border-color);
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--accent-blue);
+        }
+
+        /* 页脚样式 */
+        footer {
+            margin-top: 60px;
+            padding: 30px 20px;
+            text-align: center;
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .footer-author {
+            margin-bottom: 10px;
+        }
+
+        .footer-author span {
+            color: var(--accent-green);
+            font-weight: 600;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+
+        .footer-link {
+            color: var(--accent-blue);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .footer-link:hover {
+            color: var(--accent-green);
+        }
+
+        /* Mac terminal interface */
+        :root {
+            --bg-primary: #080d0b;
+            --bg-secondary: #0e1914;
+            --bg-tertiary: #13231b;
+            --text-primary: #e6f4ea;
+            --text-secondary: #95a89d;
+            --accent-green: #7dff66;
+            --accent-blue: #74ebff;
+            --accent-purple: #d4a6ff;
+            --accent-orange: #ff7a70;
+            --border-color: #2e8c4c;
+            --glow-green: rgba(125, 255, 102, 0.2);
+            --glow-blue: rgba(116, 235, 255, 0.18);
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            line-height: 1.5;
+        }
+
+        body::before {
+            background: repeating-linear-gradient(0deg, transparent 0, transparent 3px, rgba(125, 255, 102, 0.025) 4px);
+        }
+
+        body::after {
+            display: none;
+        }
+
+        .container {
+            max-width: 1240px;
+            padding: 20px;
+        }
+
+        header {
+            background: var(--bg-secondary);
+            border: 1px solid var(--accent-green);
+            border-radius: 0;
+            box-shadow: 0 0 24px var(--glow-green), inset 0 0 34px rgba(125, 255, 102, 0.025);
+            padding: 28px 20px 20px;
+            margin-bottom: 30px;
+        }
+
+        header::before { display: none; }
+
+        .terminal-header { display: none; }
+
+        .terminal-mark {
+            color: var(--accent-green);
+            font-size: 0.7rem;
+            font-weight: 700;
+            line-height: 1;
+            margin: 0 0 20px;
+            overflow: hidden;
+            text-shadow: 0 0 12px var(--glow-green);
+        }
+
+        h1 {
+            color: var(--accent-green);
+            background: none;
+            -webkit-text-fill-color: currentColor;
+            font-size: 2.25rem;
+            line-height: 1.1;
+            margin-bottom: 12px;
+            text-shadow: 0 0 16px var(--glow-green);
+        }
+
+        .subtitle {
+            color: var(--accent-blue);
+            font-size: 0.95rem;
+            margin-bottom: 7px;
+        }
+
+        .identity-line {
+            color: var(--text-primary);
+            border-left: 3px solid var(--accent-yellow, #f7e877);
+            background: #142119;
+            font-size: 0.84rem;
+            margin: 16px 0 18px;
+            padding: 9px 12px;
+        }
+
+        .identity-line a,
+        .footer-link {
+            color: var(--accent-blue);
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px;
+        }
+
+        .header-links {
+            gap: 18px;
+        }
+
+        .link-btn {
+            background: transparent;
+            border: 0;
+            border-bottom: 1px solid transparent;
+            border-radius: 0;
+            color: var(--text-primary);
+            padding: 2px 0;
+        }
+
+        .link-btn:hover {
+            background: transparent;
+            border-color: var(--accent-green);
+            box-shadow: none;
+            color: var(--accent-green);
+        }
+
+        .command-bar {
+            align-items: center;
+            background: #040705;
+            border: 1px solid var(--accent-green);
+            box-shadow: 0 0 16px var(--glow-green);
+            color: var(--accent-blue);
+            display: flex;
+            font-size: 0.88rem;
+            gap: 10px;
+            margin: 0 0 20px;
+            min-height: 70px;
+            padding: 14px 20px;
+        }
+
+        .command-prompt { color: var(--accent-green); font-weight: 700; }
+        .command-caret { color: var(--accent-green); margin-left: auto; }
+
+        .stats {
+            gap: 18px;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            margin-bottom: 30px;
+        }
+
+        .stat-card {
+            background: transparent;
+            border: 1px solid var(--accent-green);
+            border-radius: 0;
+            padding: 12px 14px;
+        }
+
+        .stat-card::before { display: none; }
+        .stat-label { color: var(--text-secondary); font-size: 0.72rem; }
+        .stat-value { color: var(--accent-green); font-size: 1.3rem; }
+
+        .loading, .empty-state, .error {
+            background: var(--bg-secondary);
+            border: 1px solid var(--accent-green);
+            border-radius: 0;
+            box-shadow: 0 0 14px rgba(125, 255, 102, 0.08);
+        }
+
+        .loading { padding: 50px 20px; }
+        .loading-text { color: var(--accent-blue); margin-top: 10px; }
+        .error { border-color: var(--accent-orange); color: var(--accent-orange); }
+
+        .versions-container { gap: 20px; }
+
+        .version-card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--accent-green);
+            border-left: 3px solid var(--accent-green);
+            border-radius: 0;
+        }
+
+        .version-card:hover {
+            border-color: var(--accent-green);
+            box-shadow: 0 0 20px var(--glow-green);
+        }
+
+        .version-header {
+            background: #0a120d;
+            border-bottom: 1px solid #265c36;
+            padding: 13px 16px;
+        }
+
+        .version-title { font-size: 1.08rem; }
+        .version-tag { color: var(--accent-blue); }
+        .version-date { color: var(--text-secondary); }
+
+        .badge {
+            background: transparent;
+            border: 1px solid var(--accent-green);
+            border-radius: 0;
+            color: var(--accent-green);
+            padding: 2px 7px;
+        }
+
+        .version-body { padding: 16px; }
+
+        .version-info {
+            background: transparent;
+            border: 0;
+            border-left: 2px solid #e8db69;
+            border-radius: 0;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            padding: 7px 10px;
+        }
+
+        .promo-btn {
+            background: var(--accent-green);
+            border: 1px solid var(--accent-green);
+            color: var(--bg-primary);
+            display: inline-block;
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-right: 8px;
+            margin-top: 10px;
+            padding: 7px 14px;
+            text-decoration: none;
+        }
+
+        .promo-btn:hover {
+            background: transparent;
+            color: var(--accent-green);
+            box-shadow: 0 0 12px var(--glow-green);
+        }
+
+        .packages-section { margin-top: 12px; }
+        .packages-title { color: var(--text-primary); letter-spacing: 0; margin-bottom: 4px; }
+        .packages-grid { display: block; }
+
+        .package-card {
+            align-items: center;
+            background: transparent;
+            border: 0;
+            border-radius: 0;
+            border-top: 1px solid #265c36;
+            display: grid;
+            gap: 12px;
+            grid-template-columns: minmax(0, 1fr) auto auto;
+            padding: 11px 0;
+            transform: none;
+        }
+
+        .package-card:hover {
+            background: rgba(125, 255, 102, 0.035);
+            border-color: #3eae5e;
+            box-shadow: none;
+            transform: none;
+        }
+
+        .package-header { margin: 0; min-width: 0; }
+        .package-name { color: var(--text-primary); overflow-wrap: anywhere; }
+        .package-size { color: var(--text-secondary); margin-top: 2px; }
+
+        .package-type {
+            background: transparent;
+            border: 1px solid #8063a6;
+            border-radius: 0;
+            color: var(--accent-purple);
+            margin: 0;
+            padding: 2px 6px;
+        }
+
+        .package-download {
+            background: transparent;
+            border: 1px solid var(--accent-green);
+            border-radius: 0;
+            color: var(--accent-green);
+            display: inline-block;
+            font-size: 0.76rem;
+            padding: 6px 9px;
+            width: auto;
+        }
+
+        .package-download:hover {
+            background: var(--accent-green);
+            box-shadow: 0 0 12px var(--glow-green);
+            color: var(--bg-primary);
+        }
+
+        footer {
+            background: transparent;
+            border: 0;
+            border-top: 1px solid #265c36;
+            border-radius: 0;
+            margin-top: 44px;
+            padding: 20px 0;
+            text-align: left;
+        }
+
+        .footer-links { justify-content: flex-start; margin-top: 12px; }
+
+        @media (max-width: 768px) {
+            .container { padding: 12px; }
+            header { padding: 22px 16px 18px; }
+            .terminal-mark { display: none; }
+            h1 { font-size: 1.8rem; }
+            .stats { gap: 8px; }
+            .stat-card { padding: 10px; }
+            .stat-value { font-size: 1rem; overflow-wrap: anywhere; }
+            .command-bar { font-size: 0.76rem; min-height: 56px; padding: 10px 12px; }
+            .package-card { gap: 8px; grid-template-columns: minmax(0, 1fr) auto; }
+            .package-type { grid-column: 1; justify-self: start; }
+            .package-download { grid-column: 2; grid-row: 1 / span 2; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <pre class="terminal-mark" aria-hidden="true">██╗    ██╗███████╗ ██████╗██╗  ██╗ █████╗ ████████╗
+██║    ██║██╔════╝██╔════╝██║  ██║██╔══██╗╚══██╔══╝
+██║ █╗ ██║█████╗  ██║     ███████║███████║   ██║
+██║███╗██║██╔══╝  ██║     ██╔══██║██╔══██║   ██║
+╚███╔███╔╝███████╗╚██████╗██║  ██║██║  ██║   ██║</pre>
+            <h1>WeChat Mac Versions</h1>
+            <p class="subtitle">微信 macOS 历史版本下载中心</p>
+            <div class="identity-line"><strong>Repository:</strong> <a href="https://github.com/gitsethub/WeChatVersions" target="_blank">gitsethub/WeChatVersions</a> | <a href="https://rodert.github.io/wechat-win-versions/" target="_blank">Windows Versions</a></div>
+            <div class="header-links">
+                <a href="https://github.com/gitsethub/WeChatVersions" class="link-btn" target="_blank">
+                    GitHub Repository
+                </a>
+                <a href="https://github.com/gitsethub/WeChatVersions/releases" class="link-btn" target="_blank">
+                    All Releases
+                </a>
+                <a href="https://github.com/Rodert/wechat-win-versions" class="link-btn" target="_blank">
+                    Windows Versions
+                </a>
+            </div>
+        </header>
+
+        <div class="command-bar" aria-label="Release cache status">
+            <span class="command-prompt">$</span>
+            <span>cat ./releases.json</span>
+            <span class="command-caret">&gt;_</span>
+        </div>
+
+        <div id="stats" class="stats" style="display: none;">
+            <div class="stat-card">
+                <div class="stat-label">Total Versions</div>
+                <div class="stat-value" id="total-versions">0</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Latest Version</div>
+                <div class="stat-value" id="latest-version">-</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-label">Total Packages</div>
+                <div class="stat-value" id="total-packages">0</div>
+            </div>
+        </div>
+
+        <div id="loading" class="loading">
+            <div class="terminal-loader">Loading releases...</div>
+            <div class="loading-text">Loading release data</div>
+        </div>
+
+        <div id="error" class="error" style="display: none;"></div>
+
+        <div id="versions" class="versions-container"></div>
+
+        <footer>
+            <div class="footer-author">
+                > WeChat Mac Version Archive
+            </div>
+            <div style="color: var(--text-secondary); font-size: 0.75rem; margin-top: 10px;">
+                > 收集并保存所有 Mac 微信历史版本 | Powered by GitHub Pages
+            </div>
+            <div class="footer-links" style="margin-top: 15px;">
+                <a href="https://github.com/gitsethub/WeChatVersions/releases" class="footer-link" target="_blank">
+                    🍎 Mac 版本下载
+                </a>
+                <a href="https://github.com/Rodert/wechat-win-versions" class="footer-link" target="_blank">
+                    🪟 Windows 版本下载
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const RELEASES_URL = './releases.json';
+
+        // Release 描述末尾的推荐链接（Markdown），在网页版渲染成按钮（中英文并排）。
+        const PROMO_MD = '推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)';
+        const PROMO_HTML = '<a class="promo-btn" href="https://github.com/gitsethub/AppCloner/releases" target="_blank" rel="noopener">推荐工具：Mac应用克隆器</a><a class="promo-btn" href="https://github.com/gitsethub/AppCloner/releases" target="_blank" rel="noopener">Recommended: AppCloner for Mac</a>';
+
+
+        async function fetchReleases() {
+            const loadingEl = document.getElementById('loading');
+            const errorEl = document.getElementById('error');
+            const versionsEl = document.getElementById('versions');
+            const statsEl = document.getElementById('stats');
+
+            try {
+                const response = await fetch(RELEASES_URL, { cache: 'no-store' });
+
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+
+                const releases = await response.json();
+
+                // 按四段版本号倒序排序（最新在前），避免发布/API 返回次序抖动导致 LATEST 标错。
+                const vkey = t => String(t).split('.').map(n => parseInt(n, 10) || 0);
+                releases.sort((a, b) => {
+                    const x = vkey(a.tag_name), y = vkey(b.tag_name);
+                    for (let i = 0; i < Math.max(x.length, y.length); i++) {
+                        const d = (y[i] || 0) - (x[i] || 0);
+                        if (d) return d;
+                    }
+                    return 0;
+                });
+
+                loadingEl.style.display = 'none';
+
+                if (releases.length === 0) {
+                    versionsEl.innerHTML = `
+                        <div class="empty-state">No releases found</div>
+                    `;
+                    return;
+                }
+
+                // 更新统计信息
+                updateStats(releases);
+                statsEl.style.display = 'grid';
+
+                // 渲染版本列表
+                versionsEl.innerHTML = releases.map((release, index) => {
+                    const isLatest = index === 0;
+                    const publishedDate = new Date(release.published_at).toLocaleDateString('zh-CN', {
+                        year: 'numeric',
+                        month: 'short',
+                        day: 'numeric',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+
+                    // 分类包
+                    const dmgPackages = release.assets.filter(asset => asset.name.endsWith('.dmg'));
+                    const sha256Packages = release.assets.filter(asset => asset.name.endsWith('.sha256'));
+
+                    return `
+                        <div class="version-card">
+                            <div class="version-header">
+                                <div class="version-title">
+                                    <span class="version-tag">${release.tag_name}</span>
+                                    ${isLatest ? '<span class="badge">LATEST</span>' : ''}
+                                </div>
+                                <div class="version-date">📅 ${publishedDate}</div>
+                            </div>
+                            <div class="version-body">
+                                ${release.body ? `
+                                    <div class="version-info">${renderBody(release.body)}</div>
+                                ` : ''}
+
+                                ${(dmgPackages.length > 0 || sha256Packages.length > 0) ? `
+                                    <div class="packages-section">
+                                        <div class="packages-title">📦 Available Packages</div>
+                                        <div class="packages-grid">
+                                            ${dmgPackages.map(pkg => `
+                                                <div class="package-card">
+                                                    <div class="package-header">
+                                                        <div class="package-name">${pkg.name}</div>
+                                                        <div class="package-size">${formatFileSize(pkg.size)}</div>
+                                                    </div>
+                                                    <span class="package-type">DMG</span>
+                                                    <a href="${pkg.browser_download_url}"
+                                                       class="package-download"
+                                                       target="_blank"
+                                                       download>
+                                                        Download
+                                                    </a>
+                                                </div>
+                                            `).join('')}
+                                            ${sha256Packages.map(pkg => `
+                                                <div class="package-card">
+                                                    <div class="package-header">
+                                                        <div class="package-name">${pkg.name}</div>
+                                                        <div class="package-size">${formatFileSize(pkg.size)}</div>
+                                                    </div>
+                                                    <span class="package-type">SHA256</span>
+                                                    <a href="${pkg.browser_download_url}"
+                                                       class="package-download"
+                                                       target="_blank"
+                                                       download>
+                                                        Download
+                                                    </a>
+                                                </div>
+                                            `).join('')}
+                                        </div>
+                                    </div>
+                                ` : '<div class="empty-state">No packages available</div>'}
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+            } catch (error) {
+                console.error('Error fetching releases:', error);
+                loadingEl.style.display = 'none';
+                errorEl.style.display = 'block';
+                errorEl.textContent = error.message;
+            }
+        }
+
+        function updateStats(releases) {
+            const totalVersions = releases.length;
+            const latestVersion = releases[0]?.tag_name || '-';
+            const totalPackages = releases.reduce((sum, release) => sum + release.assets.length, 0);
+
+            document.getElementById('total-versions').textContent = totalVersions;
+            document.getElementById('latest-version').textContent = latestVersion;
+            document.getElementById('total-packages').textContent = totalPackages;
+        }
+
+        function formatFileSize(bytes) {
+            if (bytes === 0) return '0 B';
+            const k = 1024;
+            const sizes = ['B', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return (bytes / Math.pow(k, i)).toFixed(2) + ' ' + sizes[i];
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function renderBody(body) {
+            let html = escapeHtml(body);
+            if (html.includes(PROMO_MD)) {
+                html = html.replace(PROMO_MD, PROMO_HTML);
+            }
+            return html;
+        }
+
+        // 页面加载时获取 releases
+        fetchReleases();
+    </script>
+</body>
+</html>
