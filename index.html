@@ -742,6 +742,7 @@
             display: inline-block;
             font-size: 0.82rem;
             font-weight: 700;
+            margin-right: 8px;
             margin-top: 10px;
             padding: 7px 14px;
             text-decoration: none;
@@ -909,9 +910,9 @@
     <script>
         const RELEASES_URL = './releases.json';
 
-        // Release 描述末尾的推荐链接（Markdown），在网页版渲染成按钮。
-        const PROMO_MD = '[推荐下载：Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases)';
-        const PROMO_HTML = '<a class="promo-btn" href="https://github.com/gitsethub/AppCloner/releases" target="_blank" rel="noopener">推荐下载：Mac应用克隆器 →</a>';
+        // Release 描述末尾的推荐链接（Markdown），在网页版渲染成按钮（中英文各一）。
+        const PROMO_MD = '推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases)\nRecommended: [Mac AppCloner](https://github.com/gitsethub/AppCloner/releases)';
+        const PROMO_HTML = '<a class="promo-btn" href="https://github.com/gitsethub/AppCloner/releases" target="_blank" rel="noopener">推荐工具：Mac应用克隆器</a><a class="promo-btn" href="https://github.com/gitsethub/AppCloner/releases" target="_blank" rel="noopener">Recommended: Mac AppCloner</a>';
 
 
         async function fetchReleases() {
