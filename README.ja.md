@@ -1,3 +1,5 @@
+> ⚠️ プロジェクトとデータが削除される可能性があります。今のうちにご活用ください。
+
 # Wechat For Macos Version Archive
 
 <sub>语言 / Languages: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md)</sub>
@@ -57,3 +59,7 @@ Releases を探す必要はありません。Web 版の**ダウンロードセ�
 
 
 *ご質問や権利侵害に関するご連絡は、issue を作成してお知らせください。*
+
+## おすすめサイト
+
+- [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— 私たちの別のプロジェクト

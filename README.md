@@ -1,3 +1,5 @@
+> ⚠️ 为避免项目 & 数据被和谐，且用且珍惜。
+
 # Wechat For Macos Version Archive
 
 <sub>语言 / Languages: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md)</sub>
@@ -57,3 +59,7 @@
 
 
 *如有问题/侵权，请直接提交 issue 告知。*
+
+## 推荐站点
+
+- [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— 我们的另一个项目
