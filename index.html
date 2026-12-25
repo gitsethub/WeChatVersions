@@ -929,6 +929,17 @@
 
                 const releases = await response.json();
 
+                // 按四段版本号倒序排序（最新在前），避免发布/API 返回次序抖动导致 LATEST 标错。
+                const vkey = t => String(t).split('.').map(n => parseInt(n, 10) || 0);
+                releases.sort((a, b) => {
+                    const x = vkey(a.tag_name), y = vkey(b.tag_name);
+                    for (let i = 0; i < Math.max(x.length, y.length); i++) {
+                        const d = (y[i] || 0) - (x[i] || 0);
+                        if (d) return d;
+                    }
+                    return 0;
+                });
+
                 loadingEl.style.display = 'none';
 
                 if (releases.length === 0) {
