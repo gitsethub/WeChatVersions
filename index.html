@@ -5,8 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WeChat Mac Versions | 微信 macOS 历史版本</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&display=swap');
-
         * {
             margin: 0;
             padding: 0;
@@ -26,10 +24,11 @@
             --border-color: #30363d;
             --glow-green: rgba(63, 185, 80, 0.3);
             --glow-blue: rgba(88, 166, 255, 0.3);
+            --font-mono: ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace;
         }
 
         body {
-            font-family: 'JetBrains Mono', 'Consolas', 'Monaco', monospace;
+            font-family: var(--font-mono);
             background: var(--bg-primary);
             color: var(--text-primary);
             min-height: 100vh;
@@ -240,7 +239,7 @@
 
         .terminal-loader {
             display: inline-block;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-mono);
         }
 
         .terminal-loader::after {
@@ -311,7 +310,7 @@
 
         .version-tag {
             color: var(--accent-blue);
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-mono);
         }
 
         .version-date {
@@ -347,7 +346,7 @@
             margin-bottom: 20px;
             font-size: 0.85rem;
             color: var(--text-secondary);
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-mono);
             white-space: pre-wrap;
             overflow-x: auto;
         }
@@ -402,7 +401,7 @@
             font-weight: 600;
             color: var(--text-primary);
             font-size: 0.9rem;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-mono);
         }
 
         .package-size {
@@ -424,7 +423,7 @@
             transition: all 0.2s ease;
             border: none;
             cursor: pointer;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-mono);
         }
 
         .package-download:hover {
@@ -444,7 +443,7 @@
             border-radius: 3px;
             font-size: 0.7rem;
             margin-top: 8px;
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-mono);
         }
 
         /* 空状态 */
