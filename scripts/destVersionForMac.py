@@ -177,6 +177,7 @@ def fetch_appcast() -> dict[str, str] | None:
             best_key = version_key
             best = {
                 "version": version,
+                "build": (item.findtext(f"{{{SPARKLE_NS}}}version") or "").strip(),
                 "url": url.strip(),
                 "length": (enclosure.get("length") or "").strip(),
                 "md5": (enclosure.get(f"{{{SPARKLE_NS}}}md5") or "").strip(),
@@ -329,6 +330,22 @@ def get_tag_from_plist(plist_path: Path) -> str:
         tag = f"{short_version}+build.{build}"
     return tag
 
+def get_build_version_from_plist(plist_path: Path) -> str:
+    """
+    解析 Info.plist 提取构建号（BuildVersion）
+
+    Args:
+        plist_path (Path): Info.plist 文件路径
+
+    Returns:
+        str: CFBundleVersion，未找到时返回空字符串
+    """
+    if not plist_path.exists():
+        return ""
+    with plist_path.open("rb") as handle:
+        data = plistlib.load(handle)
+    return str(data.get("CFBundleVersion", "")).strip()
+
 def compute_sha256(file_path: Path) -> str:
     """
     计算文件的 sha256
@@ -393,6 +410,40 @@ def get_latest_release_info() -> dict[str, str]:
         return {}
     return parse_release_body(result.stdout)
 
+def matches_latest_head_metadata(
+    download_link: str,
+    remote_size: str,
+    remote_last_modified: str,
+    latest_info: dict[str, str],
+) -> bool:
+    """
+    下载前预检：比对下载链接、ContentLength 与 LastModified 是否与最新 release 完全一致。
+    三项必须均非空且完全相同才返回 True，用于在下载前直接跳过。
+
+    Args:
+        download_link (str): 当前下载链接
+        remote_size (str): HEAD 响应中的 Content-Length
+        remote_last_modified (str): HEAD 响应中的 Last-Modified
+        latest_info (dict[str, str]): 最新 release 的信息字典
+
+    Returns:
+        bool: 是否可以判定为同一文件并跳过下载
+    """
+    latest_download_link = latest_info.get("DownloadFrom", "")
+    latest_size = latest_info.get("ContentLength", "")
+    latest_last_modified = latest_info.get("LastModified", "")
+    return bool(
+        download_link
+        and latest_download_link
+        and remote_size
+        and latest_size
+        and remote_last_modified
+        and latest_last_modified
+        and download_link == latest_download_link
+        and remote_size == latest_size
+        and remote_last_modified == latest_last_modified
+    )
+
 def tag_exists(tag: str) -> bool:
     """
     检查指定的 Git 标签是否已经存在于远程仓库中。
@@ -408,6 +459,7 @@ def tag_exists(tag: str) -> bool:
 
 def build_release_notes(
     tag: str,
+    build_version: str,
     download_link: str,
     remote_md5: str,
     sha256_sum: str,
@@ -420,6 +472,7 @@ def build_release_notes(
 
     Args:
         tag (str): 构建版本号
+        build_version (str): 构建号（BuildVersion）
         download_link (str): 下载链接
         remote_md5 (str): 远端md5的值
         sha256_sum (str): sha256的值
@@ -437,12 +490,18 @@ def build_release_notes(
         "",
         "Release details",
         f"- DestVersion: {tag}",
-        "",
-        "Source and checksums",
-        f"- DownloadFrom: {download_link}",
-        f"- Md5: {remote_md5}",
-        f"- Sha256: {sha256_sum}",
     ]
+    if build_version:
+        lines.append(f"- BuildVersion: {build_version}")
+    lines.extend(
+        [
+            "",
+            "Source and checksums",
+            f"- DownloadFrom: {download_link}",
+            f"- Md5: {remote_md5}",
+            f"- Sha256: {sha256_sum}",
+        ]
+    )
     if remote_size:
         lines.append(f"- ContentLength: {remote_size}")
     if remote_last_modified:
@@ -454,6 +513,7 @@ def build_release_notes(
 def write_sha_file(
     sha_file: Path,
     tag: str,
+    build_version: str,
     download_link: str,
     sha256_sum: str,
     remote_md5: str,
@@ -466,6 +526,7 @@ def write_sha_file(
     Args:
         sha_file (Path): SHA 文件路径
         tag (str): 构建标签
+        build_version (str): 构建号（BuildVersion）
         download_link (str): 下载链接
         sha256_sum (str): sha256的值
         remote_md5 (str): 远端md5的值
@@ -477,9 +538,15 @@ def write_sha_file(
     )
     lines = [
         f"DestVersion: {tag}",
-        f"Md5: {remote_md5}",
-        f"Sha256: {sha256_sum}",
     ]
+    if build_version:
+        lines.append(f"BuildVersion: {build_version}")
+    lines.extend(
+        [
+            f"Md5: {remote_md5}",
+            f"Sha256: {sha256_sum}",
+        ]
+    )
     if remote_size:
         lines.append(f"ContentLength: {remote_size}")
     if remote_last_modified:
@@ -511,11 +578,13 @@ def main() -> int:
         if appcast:
             download_link = appcast["url"]
             appcast_tag = appcast["version"]
-            log(f"Appcast version: {appcast_tag}")
+            appcast_build = appcast.get("build", "")
+            log(f"Appcast version: {appcast_tag}, build: {appcast_build or 'n/a'}")
         else:
             log("Appcast unavailable, falling back to website scraping.")
             download_link = fetch_download_link()
             appcast_tag = ""
+            appcast_build = ""
         log(f"Download link: {download_link}")
         appcast_notes = appcast.get("notes", "") if appcast else ""
 
@@ -534,35 +603,42 @@ def main() -> int:
             f"last_modified={remote_last_modified or 'n/a'}"
         )
 
-        # Step 3: dedup to avoid downloads.
-        # 优先使用 appcast 的精确版本号去重；appcast 不可用时回退到 MD5（及 SHA256）去重。
-        latest_md5 = ""
-        latest_sha256 = ""
-        if appcast_tag:
-            if tag_exists(appcast_tag):
-                if force_release:
-                    log(f"Version {appcast_tag} already released, but force release is enabled.")
-                else:
-                    log(f"Version {appcast_tag} already released. Skipping download.")
-                    return 0
-            log(f"Version {appcast_tag} is not released yet.")
-        else:
-            log("Fetching latest GitHub release info...")
-            latest_info = get_latest_release_info()
-            latest_md5 = latest_info.get("Md5", "")
-            latest_sha256 = latest_info.get("Sha256", "")
-            log(
-                "Latest release: "
-                f"md5={latest_md5 or 'n/a'}, "
-                f"sha256={latest_sha256 or 'n/a'}"
+        # Step 3: pre-download dedup. Fetch the latest release metadata once and use it
+        # for every check — version tag (appcast), MD5, and HEAD metadata
+        # (DownloadFrom/ContentLength/LastModified) — all decided before downloading.
+        log("Fetching latest GitHub release info...")
+        latest_info = get_latest_release_info()
+        latest_md5 = latest_info.get("Md5", "")
+        latest_sha256 = latest_info.get("Sha256", "")
+        log(
+            "Latest release: "
+            f"md5={latest_md5 or 'n/a'}, "
+            f"sha256={latest_sha256 or 'n/a'}, "
+            f"size={latest_info.get('ContentLength') or 'n/a'}, "
+            f"last_modified={latest_info.get('LastModified') or 'n/a'}"
+        )
+
+        skip_reason = ""
+        if appcast_tag and tag_exists(appcast_tag):
+            skip_reason = f"Version {appcast_tag} already released."
+        elif remote_md5 and latest_md5 and remote_md5.lower() == latest_md5.lower():
+            skip_reason = "MD5 matches the latest release."
+        elif matches_latest_head_metadata(
+            download_link, remote_size, remote_last_modified, latest_info
+        ):
+            skip_reason = (
+                "HEAD metadata (DownloadFrom, ContentLength, LastModified) "
+                "matches the latest release."
             )
 
-            if remote_md5 and latest_md5 and remote_md5 == latest_md5:
-                if force_release:
-                    log("MD5 matches latest release, but force release is enabled.")
-                else:
-                    log("No new version detected by MD5. Skipping download.")
-                    return 0
+        if skip_reason:
+            if force_release:
+                log(f"{skip_reason} But force release is enabled, continuing.")
+            else:
+                log(f"{skip_reason} Skipping download.")
+                return 0
+        elif appcast_tag:
+            log(f"Version {appcast_tag} is not released yet.")
 
         # Step 4: download DMG with retry.
         log("Downloading DMG...")
@@ -570,15 +646,18 @@ def main() -> int:
         download_with_retry(download_link, dmg_path)
         log(f"Downloaded DMG to {dmg_path}")
 
-        # Step 5: resolve tag. Use the appcast version when available, otherwise extract Info.plist via 7z.
+        # Step 5: resolve tag and build version. Use the appcast values when available,
+        # otherwise extract Info.plist via 7z.
         if appcast_tag:
             tag = appcast_tag
-            log(f"Using tag from appcast: {tag}")
+            build_version = appcast_build
+            log(f"Using tag from appcast: {tag}, build: {build_version or 'n/a'}")
         else:
             log("Extracting Info.plist from DMG with 7z...")
             plist_path = extract_info_plist(dmg_path)
             tag = get_tag_from_plist(plist_path)
-            log(f"Detected tag: {tag}")
+            build_version = get_build_version_from_plist(plist_path)
+            log(f"Detected tag: {tag}, build: {build_version or 'n/a'}")
 
         # Step 6: prepare release assets in workspace.
         log("Preparing release assets...")
@@ -596,6 +675,7 @@ def main() -> int:
         write_sha_file(
             sha_file,
             tag,
+            build_version,
             download_link,
             sha256_sum,
             remote_md5,
@@ -603,16 +683,14 @@ def main() -> int:
             remote_last_modified,
         )
 
-        # SHA256 兜底去重仅用于 appcast 不可用的回退路径（appcast 路径已按版本号去重）。
-        if not appcast_tag:
-            if not latest_md5 and latest_sha256 and sha256_sum == latest_sha256:
-                if force_release:
-                    log("SHA256 matches latest release, but force release is enabled.")
-                else:
-                    log("No new version detected by SHA256. Skipping release.")
-                    return 0
-            if not latest_md5:
-                log("Latest release has no MD5, used SHA256 fallback check.")
+        # SHA256 兜底去重：作为最后一道防线，两条路径都生效。真正避免重复下载靠
+        # Step 3 的版本号 / MD5 / HEAD 元数据预检，这里只在下载后确认文件确实相同。
+        if latest_sha256 and sha256_sum.lower() == latest_sha256.lower():
+            if force_release:
+                log("SHA256 matches latest release, but force release is enabled.")
+            else:
+                log("No new version detected by SHA256. Skipping release.")
+                return 0
 
         if tag_exists(tag):
             suffix = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d")
@@ -620,8 +698,11 @@ def main() -> int:
         log(f"Release tag: {tag}")
 
         title = f"Wechat For Mac {tag}"
+        if build_version:
+            title = f"Wechat For Mac {tag} ({build_version})"
         notes_content = build_release_notes(
             tag,
+            build_version,
             download_link,
             remote_md5,
             sha256_sum,
