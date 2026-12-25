@@ -98,7 +98,7 @@ gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E
 
 ## Рекомендуемые сайты
 
-- [AppCloner](https://github.com/gitsethub/AppCloner/releases) — инструмент клонирования приложений macOS: позволяет запускать несколько экземпляров WeChat, QQ, WeCom, Chrome и других
+- [AppCloner](https://github.com/gitsethub/AppCloner/releases) — инструмент клонирования приложений macOS
 
 ## Благодарности
 
