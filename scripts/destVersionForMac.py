@@ -22,6 +22,8 @@ BASE_DIR = Path.cwd() / "WeChatMac"
 TEMP_DIR = BASE_DIR / "temp"
 # WeChat.app 内 Info.plist 的固定路径：必须且只能取这一个文件，绝不匹配其它同名文件。
 INFO_PLIST_INNER_PATH = "WeChat.app/Contents/Info.plist"
+# 每个 Release 描述末尾追加的推荐项目（Mac 应用克隆器）。
+APPCLONER_PROMO = "Mac应用克隆器：https://github.com/gitsethub/AppCloner/releases"
 
 class DownloadLinkParser(html.parser.HTMLParser):
     """
@@ -499,6 +501,7 @@ def build_release_notes(
         lines.append(f"- LastModified: {remote_last_modified}")
     if notes:
         lines.extend(["", "Release Notes（更新说明）", notes])
+    lines.extend(["", APPCLONER_PROMO])
     return "\n".join(lines) + "\n"
 
 def write_sha_file(
