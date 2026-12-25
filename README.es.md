@@ -98,7 +98,7 @@ Proyectos relacionados:
 
 ## Sitios recomendados
 
-- [AppCloner](https://github.com/gitsethub/AppCloner/releases) — nuestro otro proyecto
+- [AppCloner](https://github.com/gitsethub/AppCloner/releases) — una herramienta de clonación de apps para macOS que permite ejecutar varias instancias de WeChat, QQ, WeCom, Chrome y más
 
 ## Agradecimientos
 

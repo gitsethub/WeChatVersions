@@ -98,7 +98,7 @@ gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E
 
 ## おすすめサイト
 
-- [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— 私たちの別のプロジェクト
+- [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— macOS アプリの多開（クローン）ツール。WeChat、QQ、WeCom、Chrome などのアプリを複数同時に起動できます
 
 ## 謝辞
 

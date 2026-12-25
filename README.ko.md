@@ -98,7 +98,7 @@ gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E
 
 ## 추천 사이트
 
-- [AppCloner](https://github.com/gitsethub/AppCloner/releases) — 우리의 또 다른 프로젝트
+- [AppCloner](https://github.com/gitsethub/AppCloner/releases) — macOS 앱 복제(다중 실행) 도구로, WeChat·QQ·WeCom·Chrome 등의 앱을 여러 개 동시에 실행할 수 있습니다
 
 ## 감사의 글
 

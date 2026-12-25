@@ -98,7 +98,7 @@ gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E
 
 ## 推荐站点
 
-- [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— 我们的另一个项目
+- [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— macOS 应用多开克隆工具，支持微信、QQ、企业微信、Chrome 等应用一键多开分身
 
 ## 致谢
 
