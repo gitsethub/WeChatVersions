@@ -43,7 +43,7 @@ OVERRIDE = {"2.3.31.22": "2.3.31.22"}
 # 每个 Release 描述末尾追加的推荐项目（Mac 应用克隆器），与 destVersionForMac.py 保持一致。
 APPCLONER_PROMO = (
     "推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases)\n"
-    "Recommended: [Mac AppCloner](https://github.com/gitsethub/AppCloner/releases)"
+    "Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)"
 )
 
 # 竞品净增的两个真新文件（已放入 Downloads，按四段版本号命名）

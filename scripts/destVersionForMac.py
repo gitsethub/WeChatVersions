@@ -25,7 +25,7 @@ INFO_PLIST_INNER_PATH = "WeChat.app/Contents/Info.plist"
 # 每个 Release 描述末尾追加的推荐项目（Mac 应用克隆器），中英文各一行。
 APPCLONER_PROMO = (
     "推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases)\n"
-    "Recommended: [Mac AppCloner](https://github.com/gitsethub/AppCloner/releases)"
+    "Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)"
 )
 
 class DownloadLinkParser(html.parser.HTMLParser):
