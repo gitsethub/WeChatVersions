@@ -6,6 +6,10 @@
 
 Recopila las versiones oficiales de WeChat para Mac y las guarda en releases.
 
+## Por qué este repositorio
+
+El CDN oficial de WeChat suele conservar solo el instalador más reciente de cada versión principal; cuando se publica una nueva versión, la anterior se sobrescribe y ya no puede descargarse desde el sitio oficial. Este repositorio comprueba el sitio oficial cada día y archiva cada versión oficial junto con su número de compilación en Releases, para poder volver a una versión concreta o solucionar problemas en cualquier momento.
+
 ## Consultar las versiones históricas en línea
 
 No hace falta buscar en los Releases: visita el **centro de descargas** web:
@@ -41,6 +45,38 @@ El siguiente GIF muestra el flujo completo de descarga:
 
 ![Cómo descargar instaladores históricos](如何下载历史安装包.gif)
 
+## Convención de Releases
+
+| Elemento | Convención | Ejemplo |
+| --- | --- | --- |
+| Tag | Número de versión de cuatro segmentos (`WeChatBundleVersion`) | `4.2.2.13` |
+| Título | `Wechat For Mac <versión> (<compilación>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| Archivos | `WeChatMac-<versión>.dmg` + `.sha256` | — |
+| Cuerpo | Líneas `Key: Value`, legibles por máquina | ver abajo |
+
+Ejemplo de cuerpo de Release:
+
+```text
+Release details
+- DestVersion: 4.2.2.13
+- BuildVersion: 270861
+
+Source and checksums
+- DownloadFrom: https://dldir1.qq.com/...
+- Md5: ...
+- Sha256: ...
+- ContentLength: ...
+- LastModified: ...
+```
+
+## Consumir sin descargar
+
+Los proyectos posteriores pueden leer `BuildVersion` directamente del cuerpo de la última Release sin descargar el instalador:
+
+```bash
+gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E 'DestVersion|BuildVersion'
+```
+
 ## Registro de cambios
 * 2026.02.12: Se reescribió el script en Python y se eliminaron archivos y código redundantes. Después de la versión `4.0.5`, la regla anterior para obtener el número de versión exacto dejó de funcionar; ya se ha corregido. Si en el futuro no se puede obtener el número de versión exacto, la etiqueta adoptará automáticamente el formato versión principal + build (por ejemplo `4.0.0+build.12345`).
 
@@ -63,3 +99,11 @@ Proyectos relacionados:
 ## Sitios recomendados
 
 - [AppCloner](https://github.com/gitsethub/AppCloner/releases) — nuestro otro proyecto
+
+## Agradecimientos
+
+Este proyecto se basa en el trabajo de los siguientes proyectos de código abierto. Muchas gracias:
+
+- [zsbai/wechat-versions](https://github.com/zsbai/wechat-versions) — el enfoque general de captura y archivado
+- [Rodert/wechat-mac-versions](https://github.com/Rodert/wechat-mac-versions) — la página web de navegación de versiones y el README multilingüe
+- [gclm/wechat-mac-versions](https://github.com/gclm/wechat-mac-versions) — la estructura del README (presentación / convención de Releases / consumo)

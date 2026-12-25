@@ -6,6 +6,10 @@
 
 公式サイトの Mac 版 WeChat を収集し、release に保存します。
 
+## このリポジトリが必要な理由
+
+WeChat 公式 CDN は通常、各大版本の最新インストーラーのみを保持しており、新バージョンが公開されると旧バージョンは上書きされ、公式サイトからダウンロードできなくなります。本リポジトリは毎日公式サイトを確認し、各公式バージョンをビルド番号とともに Releases に保存するため、いつでも特定のバージョンへ戻したり、問題の切り分けに利用できます。
+
 ## 過去バージョンをオンラインで閲覧
 
 Releases を探す必要はありません。Web 版の**ダウンロードセンター**にアクセスしてください：
@@ -41,6 +45,38 @@ Releases を探す必要はありません。Web 版の**ダウンロードセ�
 
 ![過去のインストーラーをダウンロードする方法](如何下载历史安装包.gif)
 
+## Release 規約
+
+| 項目 | 規約 | 例 |
+| --- | --- | --- |
+| Tag | 4 段のバージョン番号（`WeChatBundleVersion`） | `4.2.2.13` |
+| タイトル | `Wechat For Mac <バージョン> (<ビルド番号>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| アセット | `WeChatMac-<バージョン>.dmg` + `.sha256` | — |
+| 本文 | `Key: Value` 行、機械可読 | 下記参照 |
+
+Release 本文の例：
+
+```text
+Release details
+- DestVersion: 4.2.2.13
+- BuildVersion: 270861
+
+Source and checksums
+- DownloadFrom: https://dldir1.qq.com/...
+- Md5: ...
+- Sha256: ...
+- ContentLength: ...
+- LastModified: ...
+```
+
+## ダウンロードせずに利用する
+
+下流のプロジェクトはインストーラーをダウンロードせずに最新 Release 本文の `BuildVersion` を直接読み取れます：
+
+```bash
+gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E 'DestVersion|BuildVersion'
+```
+
 ## 更新履歴
 * 2026.02.12：Python でスクリプトを書き直し、不要なファイルとコードを削除しました。`4.0.5` 以降、正確なバージョン番号を取得する従来のルールが機能しなくなっていましたが、現在は修正済みです。今後も正確なバージョン番号を取得できない場合は、自動的にメジャーバージョン + build の形式（例：`4.0.0+build.12345`）を採用します。
 
@@ -63,3 +99,11 @@ Releases を探す必要はありません。Web 版の**ダウンロードセ�
 ## おすすめサイト
 
 - [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— 私たちの別のプロジェクト
+
+## 謝辞
+
+本プロジェクトは以下のオープンソースプロジェクトの成果を活用しています。感謝します：
+
+- [zsbai/wechat-versions](https://github.com/zsbai/wechat-versions) — 取得とアーカイブの全体的なアプローチ
+- [Rodert/wechat-mac-versions](https://github.com/Rodert/wechat-mac-versions) — Web 版バージョン閲覧ページと多言語 README
+- [gclm/wechat-mac-versions](https://github.com/gclm/wechat-mac-versions) — README の構成（価値説明 / Release 規約 / 利用方法）

@@ -6,6 +6,10 @@
 
 공식 사이트의 Mac용 WeChat 버전을 수집하여 release에 저장합니다.
 
+## 이 저장소가 필요한 이유
+
+WeChat 공식 CDN은 보통 각 메이저 버전의 최신 설치 패키지만 보관하며, 새 버전이 공개되면 이전 버전은 덮어써져 공식 사이트에서 더 이상 내려받을 수 없습니다. 이 저장소는 매일 공식 사이트를 확인하여 각 공식 버전을 빌드 번호와 함께 Releases에 보관하므로, 언제든 특정 버전으로 되돌리거나 문제를 진단할 수 있습니다.
+
 ## 이전 버전 온라인으로 보기
 
 Releases를 찾아볼 필요 없이 웹 버전 **다운로드 센터**에 접속하세요:
@@ -41,6 +45,38 @@ Releases를 찾아볼 필요 없이 웹 버전 **다운로드 센터**에 접속
 
 ![이전 설치 패키지 다운로드 방법](如何下载历史安装包.gif)
 
+## Release 규칙
+
+| 항목 | 규칙 | 예시 |
+| --- | --- | --- |
+| Tag | 네 자리 버전 번호(`WeChatBundleVersion`) | `4.2.2.13` |
+| 제목 | `Wechat For Mac <버전> (<빌드 번호>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| 자산 | `WeChatMac-<버전>.dmg` + `.sha256` | — |
+| 본문 | `Key: Value` 행, 기계 판독 가능 | 아래 참조 |
+
+Release 본문 예시:
+
+```text
+Release details
+- DestVersion: 4.2.2.13
+- BuildVersion: 270861
+
+Source and checksums
+- DownloadFrom: https://dldir1.qq.com/...
+- Md5: ...
+- Sha256: ...
+- ContentLength: ...
+- LastModified: ...
+```
+
+## 다운로드 없이 사용하기
+
+다운스트림 프로젝트는 설치 패키지를 내려받지 않고 최신 Release 본문의 `BuildVersion`을 바로 읽을 수 있습니다:
+
+```bash
+gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E 'DestVersion|BuildVersion'
+```
+
 ## 변경 로그
 * 2026.02.12: 스크립트를 Python으로 다시 작성하고 불필요한 파일과 코드를 제거했습니다. `4.0.5` 버전 이후 정확한 버전 번호를 가져오는 기존 규칙이 작동하지 않았으며, 현재 수정되었습니다. 앞으로도 정확한 버전 번호를 가져올 수 없으면 자동으로 메이저 버전 + build 형식(예: `4.0.0+build.12345`)을 사용합니다.
 
@@ -63,3 +99,11 @@ Releases를 찾아볼 필요 없이 웹 버전 **다운로드 센터**에 접속
 ## 추천 사이트
 
 - [AppCloner](https://github.com/gitsethub/AppCloner/releases) — 우리의 또 다른 프로젝트
+
+## 감사의 글
+
+이 프로젝트는 다음 오픈소스 프로젝트의 성과를 활용했습니다. 감사합니다:
+
+- [zsbai/wechat-versions](https://github.com/zsbai/wechat-versions) — 수집 및 보관 전반의 접근 방식
+- [Rodert/wechat-mac-versions](https://github.com/Rodert/wechat-mac-versions) — 웹 버전 열람 페이지와 다국어 README
+- [gclm/wechat-mac-versions](https://github.com/gclm/wechat-mac-versions) — README 구성(가치 설명 / Release 규칙 / 사용 방법)

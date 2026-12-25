@@ -6,6 +6,10 @@
 
 收集官网 Mac 微信版本并保存至release。
 
+## 为什么需要这个仓库
+
+微信官网 CDN 通常只保留每个大版本的最新安装包，新版本发布后旧版本即被覆盖，无法再从官网下载历史版本。本仓库每天自动检测官网，把每个官方版本连同构建号一起留存到 Releases，方便随时回退到指定版本或排查问题。
+
 ## 在线浏览历史版本
 
 无需翻找 Releases，直接访问网页版**版本下载中心**：
@@ -41,6 +45,38 @@
 
 ![如何下载历史安装包.gif](如何下载历史安装包.gif)
 
+## Release 规范
+
+| 项目 | 规范 | 示例 |
+| --- | --- | --- |
+| Tag | 四段版本号（`WeChatBundleVersion`） | `4.2.2.13` |
+| 标题 | `Wechat For Mac <版本号> (<构建号>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| 资产 | `WeChatMac-<版本号>.dmg` + `.sha256` | — |
+| 正文 | `Key: Value` 行，机器可解析 | 见下 |
+
+Release 正文示例：
+
+```text
+Release details
+- DestVersion: 4.2.2.13
+- BuildVersion: 270861
+
+Source and checksums
+- DownloadFrom: https://dldir1.qq.com/...
+- Md5: ...
+- Sha256: ...
+- ContentLength: ...
+- LastModified: ...
+```
+
+## 如何消费（无需下载）
+
+下游项目可直接读取最新 Release 正文里的 `BuildVersion`，无需下载安装包：
+
+```bash
+gh release view --repo gitsethub/WeChatVersions --json body --jq .body | grep -E 'DestVersion|BuildVersion'
+```
+
 ## 更新日志
 * 2026.2.12：使用python重写脚本，移除冗余文件和代码。在`4.0.5`版本后，之前获取精确版本号的规则失效，目前已修复；未来如果继续出现无法获取精确版本号则会自动采用大版本+build的形式（如`4.0.0+build.12345`）。
 
@@ -63,3 +99,11 @@
 ## 推荐站点
 
 - [AppCloner](https://github.com/gitsethub/AppCloner/releases) —— 我们的另一个项目
+
+## 致谢
+
+本项目吸纳了以下开源项目的成果，特此致谢：
+
+- [zsbai/wechat-versions](https://github.com/zsbai/wechat-versions) —— 抓取与存档的整体思路
+- [Rodert/wechat-mac-versions](https://github.com/Rodert/wechat-mac-versions) —— 网页版版本浏览页与多语言 README
+- [gclm/wechat-mac-versions](https://github.com/gclm/wechat-mac-versions) —— README 文档结构（价值说明 / Release 规范 / 消费方式）
