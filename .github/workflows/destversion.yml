@@ -1,0 +1,38 @@
+name: Wechat Dest Version
+
+on:
+  schedule:
+    # 北京时间 03:17（UTC 19:17），避开整点高峰
+    - cron: '17 19 * * *'
+    # 北京时间 15:17（UTC 07:17），避开整点高峰
+    - cron: '17 7 * * *'
+  workflow_dispatch:
+    inputs:
+      force_release:
+        description: '强制创建 Release（忽略版本检查）'
+        type: boolean
+        default: false
+
+jobs:
+  save_new_wechat:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check new version and push
+        env: 
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE_RELEASE: ${{ github.event.inputs.force_release }}
+        run: python3 ./scripts/destVersionForMac.py
+
+      - name: Keep repository active
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/last-check
+          git add .github/last-check
+          git commit -m "chore: keep-alive $(date -u +%Y-%m-%d)" || true
+          git push
