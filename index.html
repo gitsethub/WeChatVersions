@@ -735,6 +735,24 @@
             padding: 7px 10px;
         }
 
+        .promo-btn {
+            background: var(--accent-green);
+            border: 1px solid var(--accent-green);
+            color: var(--bg-primary);
+            display: inline-block;
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-top: 10px;
+            padding: 7px 14px;
+            text-decoration: none;
+        }
+
+        .promo-btn:hover {
+            background: transparent;
+            color: var(--accent-green);
+            box-shadow: 0 0 12px var(--glow-green);
+        }
+
         .packages-section { margin-top: 12px; }
         .packages-title { color: var(--text-primary); letter-spacing: 0; margin-bottom: 4px; }
         .packages-grid { display: block; }
@@ -891,6 +909,11 @@
     <script>
         const RELEASES_URL = './releases.json';
 
+        // Release 描述末尾的推荐链接（Markdown），在网页版渲染成按钮。
+        const PROMO_MD = '[推荐下载：Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases)';
+        const PROMO_HTML = '<a class="promo-btn" href="https://github.com/gitsethub/AppCloner/releases" target="_blank" rel="noopener">推荐下载：Mac应用克隆器 →</a>';
+
+
         async function fetchReleases() {
             const loadingEl = document.getElementById('loading');
             const errorEl = document.getElementById('error');
@@ -945,7 +968,7 @@
                             </div>
                             <div class="version-body">
                                 ${release.body ? `
-                                    <div class="version-info">${escapeHtml(release.body)}</div>
+                                    <div class="version-info">${renderBody(release.body)}</div>
                                 ` : ''}
 
                                 ${(dmgPackages.length > 0 || sha256Packages.length > 0) ? `
@@ -1020,6 +1043,14 @@
             const div = document.createElement('div');
             div.textContent = text;
             return div.innerHTML;
+        }
+
+        function renderBody(body) {
+            let html = escapeHtml(body);
+            if (html.includes(PROMO_MD)) {
+                html = html.replace(PROMO_MD, PROMO_HTML);
+            }
+            return html;
         }
 
         // 页面加载时获取 releases
