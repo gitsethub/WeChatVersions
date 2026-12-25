@@ -20,6 +20,8 @@ SPARKLE_NS = "http://www.andymatuschak.org/xml-namespaces/sparkle"
 XML_LANG_ATTR = "{http://www.w3.org/XML/1998/namespace}lang"
 BASE_DIR = Path.cwd() / "WeChatMac"
 TEMP_DIR = BASE_DIR / "temp"
+# WeChat.app 内 Info.plist 的固定路径：必须且只能取这一个文件，绝不匹配其它同名文件。
+INFO_PLIST_INNER_PATH = "WeChat.app/Contents/Info.plist"
 
 class DownloadLinkParser(html.parser.HTMLParser):
     """
@@ -271,29 +273,18 @@ def extract_info_plist(dmg_path: Path) -> Path:
     shutil.rmtree(extract_dir, ignore_errors=True)
     extract_dir.mkdir(parents=True, exist_ok=True)
 
-    # 先列出镜像内容，定位 Info.plist 在归档中的真实路径（可能带卷名前缀）。
-    listing = run(["7z", "l", "-slt", str(dmg_path)], check=False)
-    if listing.returncode != 0:
-        raise RuntimeError(f"7z failed to read DMG: {listing.stdout}")
+    # 按写死的固定路径精确抽取：只抽出这一个文件，镜像里的其它同名文件不会被匹配。
+    result = run(
+        ["7z", "x", str(dmg_path), f"-o{extract_dir}", "-y", INFO_PLIST_INNER_PATH],
+        check=False,
+    )
+    if result.returncode != 0:
+        raise RuntimeError(f"Failed to extract Info.plist from DMG: {result.stdout}")
 
-    entry = ""
-    for line in listing.stdout.splitlines():
-        if not line.startswith("Path = "):
-            continue
-        candidate = line[len("Path = "):].strip()
-        if candidate.replace("\\", "/").endswith("WeChat.app/Contents/Info.plist"):
-            entry = candidate
-            break
-    if not entry:
-        raise RuntimeError("Info.plist not found inside DMG.")
-
-    # 仅抽取该文件，避免解出整个应用。
-    run(["7z", "x", str(dmg_path), f"-o{extract_dir}", "-y", entry], check=False)
-
-    for path in extract_dir.rglob("Info.plist"):
-        if str(path).replace("\\", "/").endswith("WeChat.app/Contents/Info.plist"):
-            return path
-    raise RuntimeError("Info.plist was not extracted from DMG.")
+    info_plist = extract_dir / INFO_PLIST_INNER_PATH
+    if not info_plist.is_file():
+        raise RuntimeError("Info.plist was not extracted from DMG.")
+    return info_plist
 
 def get_tag_from_plist(plist_path: Path) -> str:
     """
