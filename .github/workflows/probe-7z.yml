@@ -1,0 +1,60 @@
+name: probe-7z
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Runner and 7-Zip info
+        run: |
+          . /etc/os-release; echo "OS: $PRETTY_NAME"
+          uname -a
+          echo "--- which ---"
+          for b in 7z 7zz 7za 7zr p7zip; do printf "%s -> " "$b"; command -v "$b" || echo "NOT FOUND"; done
+          echo "--- 7z i (first lines) ---"
+          7z i 2>&1 | sed -n '1,8p' || true
+          echo "--- dpkg 7zip/p7zip ---"
+          dpkg -l 2>/dev/null | grep -iE '7zip|p7zip' || true
+
+      - name: Download WeChat DMG
+        run: |
+          URL=$(curl -fsSL https://dldir1.qq.com/weixin/mac/mac-release.xml | grep -oE '<enclosure url="[^"]+"' | head -1 | sed 's/.*url="//;s/"$//')
+          echo "URL=$URL"
+          for i in 1 2 3; do wget -q "$URL" -O /tmp/wechat.dmg && break || sleep 5; done
+          ls -l /tmp/wechat.dmg
+
+      - name: Test with preinstalled 7z
+        run: |
+          echo "===== preinstalled 7z ====="
+          echo "=== 7z l -slt (head) ==="
+          7z l -slt /tmp/wechat.dmg > /tmp/list_old.txt 2>&1; echo "list rc=$?"
+          sed -n '1,15p' /tmp/list_old.txt
+          echo "=== entry count ==="
+          grep -c '^Path = ' /tmp/list_old.txt || true
+          ENTRY=$(grep '^Path = ' /tmp/list_old.txt | sed 's/^Path = //' | grep -m1 'WeChat.app/Contents/Info.plist')
+          echo "ENTRY=[$ENTRY]"
+          echo "=== 7z x ==="
+          rm -rf /tmp/out_old; mkdir -p /tmp/out_old
+          if [ -n "$ENTRY" ]; then 7z x -y -o/tmp/out_old /tmp/wechat.dmg "$ENTRY" 2>&1 | tail -15; echo "extract rc=${PIPESTATUS[0]}"; else echo "SKIP: entry not found in listing"; fi
+          echo "=== result ==="
+          find /tmp/out_old -name Info.plist 2>/dev/null || echo "NO Info.plist extracted"
+
+      - name: Install latest 7zz and test
+        run: |
+          echo "===== official 7zz 26.06 ====="
+          curl -fsSL https://github.com/ip7z/7zip/releases/download/26.06/7z2606-linux-x64.tar.xz | tar -xJ -C /tmp 7zzs
+          chmod +x /tmp/7zzs
+          /tmp/7zzs i 2>&1 | sed -n '1,8p'
+          echo "=== 7zz l -slt ==="
+          /tmp/7zzs l -slt /tmp/wechat.dmg > /tmp/list_new.txt 2>&1; echo "list rc=$?"
+          echo "=== entry count ==="
+          grep -c '^Path = ' /tmp/list_new.txt || true
+          ENTRY=$(grep '^Path = ' /tmp/list_new.txt | sed 's/^Path = //' | grep -m1 'WeChat.app/Contents/Info.plist')
+          echo "ENTRY=[$ENTRY]"
+          echo "=== 7zz x ==="
+          rm -rf /tmp/out_new; mkdir -p /tmp/out_new
+          if [ -n "$ENTRY" ]; then /tmp/7zzs x -y -o/tmp/out_new /tmp/wechat.dmg "$ENTRY" 2>&1 | tail -15; echo "extract rc=${PIPESTATUS[0]}"; else echo "SKIP: entry not found in listing"; fi
+          echo "=== result ==="
+          find /tmp/out_new -name Info.plist 2>/dev/null || echo "NO Info.plist extracted"
