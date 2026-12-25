@@ -4,29 +4,33 @@
 
 特性：
   - 可断点续传：已存在的 tag 且资产齐全则跳过；缺资产则补齐后继续。
-  - 分批重试：每次运行只发布 --count 个（默认 5，从最老版本开始），
-    API/上传均带指数退避重试；重跑该命令即可从断点继续。
+  - 并发上传：批内多个版本并行（--jobs），上传时实时打印进度与速度，不再空等。
+  - 一次分页拉取全部 Release，本地判定已完成项，避免逐个空查。
+  - 单文件一次读取同时算出 md5+sha256，省一遍磁盘读。
   - 顺序：按四段版本号数值从小到大（最老 -> 最新）。
 
 用法：
-  python3 scripts/publish_history.py --count 5      # 发布接下来 5 个
-  python3 scripts/publish_history.py --count 5 --dry-run
-  python3 scripts/publish_history.py --count 20     # 继续发布接下来的 20 个
+  python3 scripts/publish_history.py --count 10 --jobs 3    # 并发发布接下来 10 个
+  python3 scripts/publish_history.py --count 10 --dry-run
+  python3 scripts/publish_history.py --count 20 --jobs 4    # 加大并发
 
-依赖：/tmp/.ghtoken（GitHub Token）、/tmp/local_verified.json（本机核验结果）、curl。
+依赖：/tmp/.ghtoken（GitHub Token）、/tmp/local_verified.json（本机核验结果）。
 """
 
 import argparse
 import datetime
 import hashlib
+import http.client
 import json
 import os
-import subprocess
+import ssl
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from email.utils import formatdate
 
 OWNER = "gitsethub"
@@ -62,9 +66,12 @@ NETNEW = [
     },
 ]
 
+_PRINT_LOCK = threading.Lock()
+
 
 def log(msg: str) -> None:
-    print(msg, flush=True)
+    with _PRINT_LOCK:
+        print(msg, flush=True)
 
 
 def token() -> str:
@@ -142,6 +149,25 @@ def get_release(tag: str):
     raise RuntimeError(f"GET release {tag} -> {code}: {data}")
 
 
+def list_existing() -> dict:
+    """一次分页拉取全部 Release，返回 {tag: set(已上传资产名)}。"""
+    result = {}
+    page = 1
+    while True:
+        code, data = api("GET", f"{RELEASES}?per_page=100&page={page}")
+        if code != 200 or not isinstance(data, list):
+            break
+        if not data:
+            break
+        for r in data:
+            names = {a["name"] for a in r.get("assets", []) if a.get("state") == "uploaded"}
+            result[r["tag_name"]] = names
+        if len(data) < 100:
+            break
+        page += 1
+    return result
+
+
 def ensure_release(tag: str, title: str, body: str):
     rel = get_release(tag)
     if rel:
@@ -162,53 +188,69 @@ def ensure_release(tag: str, title: str, body: str):
     raise RuntimeError(f"create release {tag} -> {code}: {data}")
 
 
-def upload_asset(upload_url: str, path: str, name: str, ctype: str, retries: int = 5) -> bool:
-    """用 curl 流式上传资产（大文件不占内存），带重试。"""
+def upload_asset(upload_url: str, path: str, name: str, ctype: str,
+                 label: str = "", retries: int = 5) -> bool:
+    """流式上传资产，实时打印进度与速度（每 2 秒一行），带重试。"""
     base = upload_url.split("{")[0]
-    url = base + "?name=" + urllib.parse.quote(name)
-    for i in range(retries):
-        cmd = [
-            "curl", "-sS", "-X", "POST",
-            "-H", f"Authorization: token {token()}",
-            "-H", "Accept: application/vnd.github+json",
-            "-H", f"Content-Type: {ctype}",
-            "-T", path,
-            "-o", "/tmp/_upload_resp.json", "-w", "%{http_code}",
-            "--retry", "3", "--retry-delay", "5", "--retry-all-errors",
-            "--connect-timeout", "30",
-            url,
-        ]
-        proc = subprocess.run(cmd, capture_output=True)
-        code = proc.stdout.decode().strip()
-        if code == "201":
-            return True
-        detail = ""
+    u = urllib.parse.urlsplit(base)
+    target = u.path + "?name=" + urllib.parse.quote(name)
+    size = os.path.getsize(path)
+    for attempt in range(retries):
+        start = time.time()
         try:
-            detail = json.dumps(json.load(open("/tmp/_upload_resp.json")))[:300]
-        except Exception:
-            pass
-        log(f"    upload '{name}' attempt {i + 1} -> HTTP {code} {detail} "
-            f"{proc.stderr.decode(errors='replace')[:200]}")
-        if code == "422" and "already_exists" in detail:
+            ctx = ssl.create_default_context()
+            conn = http.client.HTTPSConnection(u.netloc, timeout=180, context=ctx)
+            conn.putrequest("POST", target, skip_accept_encoding=True)
+            conn.putheader("Authorization", f"token {token()}")
+            conn.putheader("Accept", "application/vnd.github+json")
+            conn.putheader("Content-Type", ctype)
+            conn.putheader("Content-Length", str(size))
+            conn.putheader("User-Agent", "wechat-history-publisher")
+            conn.endheaders()
+            sent = 0
+            last = start
+            with open(path, "rb") as fh:
+                while True:
+                    chunk = fh.read(262144)
+                    if not chunk:
+                        break
+                    conn.send(chunk)
+                    sent += len(chunk)
+                    now = time.time()
+                    if now - last >= 2 and size:
+                        el = max(now - start, 1e-6)
+                        pct = sent * 100.0 / size
+                        log(f"    {label} {pct:5.1f}%  {sent/1e6:7.1f}/{size/1e6:.0f}MB  "
+                            f"{sent/el/1e6:5.2f} MB/s")
+                        last = now
+            resp = conn.getresponse()
+            code = resp.status
+            body = resp.read().decode(errors="replace")
+            conn.close()
+        except Exception as exc:
+            log(f"    {label} 上传异常 attempt {attempt + 1}: {exc}")
+            time.sleep(5 * (attempt + 1))
+            continue
+        if code == 201:
+            el = max(time.time() - start, 1e-6)
+            log(f"    {label} 100%  {size/1e6:.0f}MB  用时 {el:.1f}s  均速 {size/el/1e6:.2f} MB/s")
             return True
-        time.sleep(5 * (i + 1))
+        if code == 422 and "already_exists" in body:
+            return True
+        log(f"    {label} attempt {attempt + 1} -> HTTP {code} {body[:300]}")
+        time.sleep(5 * (attempt + 1))
     return False
 
 
-def sha256_of(path: str) -> str:
-    h = hashlib.sha256()
+def digests(path: str) -> tuple:
+    """一次读取同时算 md5 与 sha256，返回 (md5, sha256)。"""
+    h256 = hashlib.sha256()
+    hmd5 = hashlib.md5()
     with open(path, "rb") as fh:
         for chunk in iter(lambda: fh.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
-
-
-def md5_of(path: str) -> str:
-    h = hashlib.md5()
-    with open(path, "rb") as fh:
-        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
-            h.update(chunk)
-    return h.hexdigest()
+            h256.update(chunk)
+            hmd5.update(chunk)
+    return hmd5.hexdigest(), h256.hexdigest()
 
 
 def build_notes(tag, build, url, md5, sha256, size, lastmod) -> str:
@@ -252,11 +294,10 @@ def publish_one(item: dict) -> str:
     dmg_name = f"WeChatMac-{tag}.dmg"
     sha_name = dmg_name + ".sha256"
 
-    actual = sha256_of(path)
+    md5, actual = digests(path)
     if item["sha256"] and actual != item["sha256"]:
         raise RuntimeError(f"sha256 mismatch for {tag}: disk={actual} expected={item['sha256']}")
     size = os.path.getsize(path)
-    md5 = md5_of(path)
     lastmod = formatdate(os.path.getmtime(path), usegmt=True)
     url = (f"https://github.com/{OWNER}/{REPO}/releases/download/"
            f"{urllib.parse.quote(tag)}/{urllib.parse.quote(dmg_name)}")
@@ -267,61 +308,81 @@ def publish_one(item: dict) -> str:
     have = {a["name"] for a in rel.get("assets", []) if a.get("state") == "uploaded"}
 
     if dmg_name in have:
-        log(f"    dmg already present: {dmg_name}")
+        log(f"    [{tag}] dmg 已存在: {dmg_name}")
     else:
-        log(f"    uploading {dmg_name} ({size / 1e6:.0f} MB) ...")
-        if not upload_asset(rel["upload_url"], path, dmg_name, "application/x-apple-diskimage"):
+        log(f"    [{tag}] 开始上传 {dmg_name} ({size / 1e6:.0f} MB) ...")
+        if not upload_asset(rel["upload_url"], path, dmg_name,
+                            "application/x-apple-diskimage", label=tag):
             raise RuntimeError(f"dmg upload failed: {dmg_name}")
 
     if sha_name in have:
-        log(f"    sha already present: {sha_name}")
+        log(f"    [{tag}] sha 已存在: {sha_name}")
     else:
         tmp = f"/tmp/{sha_name}"
         with open(tmp, "w", encoding="utf-8") as fh:
             fh.write(build_sha(tag, build, md5, item["sha256"], size, lastmod, url))
-        log(f"    uploading {sha_name} ...")
-        if not upload_asset(rel["upload_url"], tmp, sha_name, "text/plain; charset=utf-8"):
+        if not upload_asset(rel["upload_url"], tmp, sha_name,
+                            "text/plain; charset=utf-8", label=tag):
             raise RuntimeError(f"sha upload failed: {sha_name}")
 
     return rel["html_url"]
 
 
-def is_done(tag: str, names: list) -> bool:
-    rel = get_release(tag)
-    if not rel:
-        return False
-    have = {a["name"] for a in rel.get("assets", []) if a.get("state") == "uploaded"}
-    return all(n in have for n in names)
+def process(item: dict):
+    tag = item["version"]
+    try:
+        return tag, "OK", publish_one(item), None
+    except Exception as exc:
+        return tag, "FAIL", None, str(exc)
 
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--count", type=int, default=5, help="本次发布数量（默认 5）")
+    ap.add_argument("--count", type=int, default=10, help="本次发布数量（默认 10）")
+    ap.add_argument("--jobs", type=int, default=3, help="并发上传的版本数（默认 3）")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
     items = load_items()
     log(f"唯一版本总数: {len(items)}（最老 -> 最新）")
 
-    done = 0
+    existing = list_existing()
+    log(f"线上已有 Release: {len(existing)}")
+
+    pending = []
     for it in items:
         tag = it["version"]
-        names = [f"WeChatMac-{tag}.dmg", f"WeChatMac-{tag}.dmg.sha256"]
-        if is_done(tag, names):
-            log(f"SKIP 已发布: {tag}")
+        names = {f"WeChatMac-{tag}.dmg", f"WeChatMac-{tag}.dmg.sha256"}
+        if names.issubset(existing.get(tag, set())):
             continue
-        if done >= args.count:
-            log(f"本批完成 {done} 个；下一个待发布: {tag}")
+        pending.append(it)
+        if len(pending) >= args.count:
             break
-        log(f"[{done + 1}/{args.count}] 发布 {tag} (build {it['build']}) ...")
-        if args.dry_run:
-            done += 1
-            continue
-        html = publish_one(it)
-        log(f"    OK -> {html}")
-        done += 1
 
-    log(f"本次共发布 {done} 个。")
+    if not pending:
+        log("没有待发布项，全部已发布完毕。")
+        return 0
+
+    next_tag = pending[0]["version"]
+    log(f"本批 {len(pending)} 个（并发 {args.jobs}），首个: {next_tag}")
+    for it in pending:
+        log(f"    - {it['version']} (build {it['build']})")
+
+    if args.dry_run:
+        return 0
+
+    done = 0
+    with ThreadPoolExecutor(max_workers=max(1, args.jobs)) as ex:
+        futs = {ex.submit(process, it): it for it in pending}
+        for fut in as_completed(futs):
+            tag, status, html, err = fut.result()
+            if status == "OK":
+                done += 1
+                log(f"OK   {tag} -> {html}")
+            else:
+                log(f"FAIL {tag}: {err}")
+
+    log(f"本次成功发布 {done}/{len(pending)} 个。")
     return 0
 
 
