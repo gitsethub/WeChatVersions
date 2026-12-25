@@ -4,6 +4,14 @@
 
 Recueille les versions officielles de WeChat pour Mac et les enregistre dans les releases.
 
+## Consulter les versions historiques en ligne
+
+Pas besoin de parcourir les Releases — rendez-vous sur le **centre de téléchargement** web :
+
+> **https://gitsethub.github.io/WeChatVersions/**
+
+La page liste automatiquement toutes les versions historiques et propose le téléchargement en un clic des fichiers `.dmg` et `.sha256`.
+
 ## Dépôts des versions historiques de WeChat
 
 - [Versions historiques de WeChat pour Android](https://github.com/Rodert/wechat-android-versions)

@@ -4,6 +4,14 @@
 
 公式サイトの Mac 版 WeChat を収集し、release に保存します。
 
+## 過去バージョンをオンラインで閲覧
+
+Releases を探す必要はありません。Web 版の**ダウンロードセンター**にアクセスしてください：
+
+> **https://gitsethub.github.io/WeChatVersions/**
+
+すべての過去バージョンを自動で一覧表示し、`.dmg` と `.sha256` ファイルをワンクリックでダウンロードできます。
+
 ## WeChat 過去バージョンのリポジトリ
 
 - [Android 版 WeChat の過去バージョン](https://github.com/Rodert/wechat-android-versions)

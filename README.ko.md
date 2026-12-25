@@ -4,6 +4,14 @@
 
 공식 사이트의 Mac용 WeChat 버전을 수집하여 release에 저장합니다.
 
+## 이전 버전 온라인으로 보기
+
+Releases를 찾아볼 필요 없이 웹 버전 **다운로드 센터**에 접속하세요:
+
+> **https://gitsethub.github.io/WeChatVersions/**
+
+모든 이전 버전을 자동으로 나열하고 `.dmg`와 `.sha256` 파일을 클릭 한 번으로 내려받을 수 있습니다.
+
 ## WeChat 이전 버전 저장소
 
 - [Android용 WeChat 이전 버전](https://github.com/Rodert/wechat-android-versions)
