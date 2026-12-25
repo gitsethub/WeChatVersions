@@ -4,6 +4,14 @@
 
 收集官网 Mac 微信版本并保存至release。
 
+## 在线浏览历史版本
+
+无需翻找 Releases，直接访问网页版**版本下载中心**：
+
+> **https://gitsethub.github.io/WeChatVersions/**
+
+网页自动列出所有历史版本，并提供 `.dmg` 与 `.sha256` 文件的一键下载。
+
 ## 微信历史版本仓库
 
 - [Android 微信历史版本](https://github.com/Rodert/wechat-android-versions)
