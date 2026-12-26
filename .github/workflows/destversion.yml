@@ -6,6 +6,9 @@ on:
     - cron: '17 19 * * *'
     # 北京时间 15:17（UTC 07:17），避开整点高峰
     - cron: '17 7 * * *'
+  # 手动删除/编辑 Release 后立即同步站点缓存；删除时并清理残留 tag。
+  release:
+    types: [deleted, edited]
   workflow_dispatch:
     inputs:
       force_release:
@@ -25,8 +28,32 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
+        with:
+          # release 事件下 github.ref 是 tag（删除 Release 时 tag 往往已不存在），
+          # 显式检出默认分支，保证缓存提交始终落在 main。
+          ref: ${{ github.event.repository.default_branch }}
 
+      # 删除 Release 时，若对应 tag 仍残留（如删除时未勾选“删除标签”），一并删除，保持同步。
+      - name: Delete leftover tag
+        if: github.event_name == 'release' && github.event.action == 'deleted'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          if [ -z "$TAG" ]; then
+            echo "No tag in event payload."
+            exit 0
+          fi
+          if [ -n "$(git ls-remote --tags origin "refs/tags/${TAG}")" ]; then
+            gh api -X DELETE "repos/${{ github.repository }}/git/refs/tags/${TAG}"
+            echo "Deleted leftover tag: ${TAG}"
+          else
+            echo "Tag already gone: ${TAG}"
+          fi
+
+      # 仅在非 release 事件下检测新版本；删除 Release 触发时只重建缓存，不重新下载/发布。
       - name: Check new version and push
+        if: github.event_name != 'release'
         env: 
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_RELEASE: ${{ github.event.inputs.force_release }}
