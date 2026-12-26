@@ -503,12 +503,14 @@ def build_release_notes(
     if remote_last_modified:
         lines.append(f"- LastModified: {remote_last_modified}")
     if notes:
-        # 更新说明源自微信 appcast 的裸 <li>，外层没有 <ul>，在 GitHub 渲染下不会缩进
-        # （只有 <ul> 才带 padding-left:2em）。这里补上 <ul> 包裹，使其与 Release details
-        # 的列表缩进保持一致；并把语言块之间的空行压成单换行，确保是同一个列表块。
-        # <ul> 自带 margin-bottom，与下方推荐行（<p>）之间即为一个标准段间距，无需再补空段落。
-        notes_list = "<ul>\n" + re.sub(r"\n\s*\n", "\n", notes).strip() + "\n</ul>"
-        lines.extend(["", "Release Notes（更新说明）", notes_list])
+        # appcast 的更新说明是裸 <li>...</li>。逐条提取并转成 Markdown 列表项（"- " 前缀），
+        # 与上方 Release details / Source and checksums 的 "- Key: Value" 风格保持统一。
+        items = re.findall(r"<li>(.*?)</li>", notes, flags=re.IGNORECASE | re.DOTALL)
+        items = [item.strip() for item in items if item.strip()]
+        if not items:
+            # 兜底：万一说明不是 <li> 结构，按非空行逐行处理。
+            items = [line.strip() for line in notes.splitlines() if line.strip()]
+        lines.extend(["", "Release Notes（更新说明）"] + [f"- {item}" for item in items])
     lines.extend(["", APPCLONER_PROMO])
     return "\n".join(lines) + "\n"
 
