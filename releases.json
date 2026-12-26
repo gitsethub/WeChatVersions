@@ -34,7 +34,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-12-26T05:22:52Z",
-    "updated_at": "2026-12-26T05:27:40Z",
+    "updated_at": "2026-12-26T07:17:36Z",
     "published_at": "2026-12-26T05:27:40Z",
     "assets": [
       {
@@ -112,7 +112,7 @@
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/4.2.2.13",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/4.2.2.13",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 4.2.2.13\n- BuildVersion: 270861\n\nSource and checksums\n- DownloadFrom: https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.2.13_270861.dmg?t=1798103659\n- Md5: eac6ee29b4a6783c0d106f5bb18f324d\n- Sha256: b2b65d8a3d93bec9e001f281eaf106bc7ece45b71d5571f53e97a64099f83c97\n- ContentLength: 543266224\n- LastModified: Thu, 24 Dec 2026 09:20:44 GMT\n\nRelease Notes（更新说明）\n<ul>\n<li> 修复一些已知问题。</li>\n<li> Rotate your video orientation during video calls </li>\n<li> Fix some known issues</li>\n</ul>\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 4.2.2.13\n- BuildVersion: 270861\n\nSource and checksums\n- DownloadFrom: https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.2.13_270861.dmg?t=1798103659\n- Md5: eac6ee29b4a6783c0d106f5bb18f324d\n- Sha256: b2b65d8a3d93bec9e001f281eaf106bc7ece45b71d5571f53e97a64099f83c97\n- ContentLength: 543266224\n- LastModified: Thu, 24 Dec 2026 09:20:44 GMT\n\nRelease Notes（更新说明）\n- 修复一些已知问题。\n- Rotate your video orientation during video calls\n- Fix some known issues\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/497926359",
