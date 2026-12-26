@@ -1058,6 +1058,12 @@
 
         function renderBody(body) {
             let html = escapeHtml(body);
+            // 脚本生成的更新说明是 <ul>/<li>。为在网页上也渲染成真正的列表，
+            // 仅把这几个标签还原为真实标签，其余内容保持转义（防注入）。
+            html = html.replace(/&lt;(\/?ul|\/?li)&gt;/g, '<$1>');
+            // version-info 是 white-space: pre-wrap，会把列表内部换行撑成空行；
+            // 去掉 <ul> 内部的换行，使其成为紧凑列表。
+            html = html.replace(/<ul>[\s\S]*?<\/ul>/, block => block.replace(/[\r\n]+/g, ''));
             if (html.includes(PROMO_MD)) {
                 html = html.replace(PROMO_MD, PROMO_HTML);
             }
