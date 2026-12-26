@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WeChat Mac Versions | 微信 macOS 历史版本</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
     <style>
         * {
             margin: 0;
@@ -972,7 +973,7 @@
                         <div class="version-card">
                             <div class="version-header">
                                 <div class="version-title">
-                                    <span class="version-tag">${release.tag_name}</span>
+                                    <span class="version-tag">${escapeHtml(release.tag_name)}</span>
                                     ${isLatest ? '<span class="badge">LATEST</span>' : ''}
                                 </div>
                                 <div class="version-date">📅 ${publishedDate}</div>
@@ -989,7 +990,7 @@
                                             ${dmgPackages.map(pkg => `
                                                 <div class="package-card">
                                                     <div class="package-header">
-                                                        <div class="package-name">${pkg.name}</div>
+                                                        <div class="package-name">${escapeHtml(pkg.name)}</div>
                                                         <div class="package-size">${formatFileSize(pkg.size)}</div>
                                                     </div>
                                                     <span class="package-type">DMG</span>
@@ -1004,7 +1005,7 @@
                                             ${sha256Packages.map(pkg => `
                                                 <div class="package-card">
                                                     <div class="package-header">
-                                                        <div class="package-name">${pkg.name}</div>
+                                                        <div class="package-name">${escapeHtml(pkg.name)}</div>
                                                         <div class="package-size">${formatFileSize(pkg.size)}</div>
                                                     </div>
                                                     <span class="package-type">SHA256</span>
