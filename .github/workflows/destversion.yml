@@ -13,6 +13,11 @@ on:
         type: boolean
         default: false
 
+# 串行化：手动触发与定时任务不重叠，避免并发创建 Release / 同时 push 冲突。
+concurrency:
+  group: destversion
+  cancel-in-progress: false
+
 jobs:
   save_new_wechat:
     runs-on: ubuntu-latest
@@ -39,23 +44,28 @@ jobs:
             });
             fs.writeFileSync('releases.json', `${JSON.stringify(releases, null, 2)}\n`);
 
-      - name: Commit release cache
-        run: |
-          git add releases.json
-          if git diff --cached --quiet -- releases.json; then
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update release cache"
-          git push
-
-      - name: Keep repository active
+      # 把 release 缓存与 keep-alive 合并为一次提交、一次 push：
+      # 避免一次运行产生两次 push（会触发两次 Pages 构建，且可能互相顶掉出现 errored 构建）。
+      - name: Commit release cache and keep-alive
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           date -u +"%Y-%m-%dT%H:%M:%SZ" > .github/last-check
-          git add .github/last-check
-          git commit -m "chore: keep-alive $(date -u +%Y-%m-%d)" || true
-          git push
+          git add releases.json .github/last-check
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: update release cache and keep-alive $(date -u +%Y-%m-%d)"
+          # push 容错：远端可能有新提交，先 rebase 再推；失败重试，最终仍失败才报错。
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash && git push; then
+              echo "Pushed on attempt ${attempt}."
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed, retrying..."
+            sleep 5
+          done
+          echo "Failed to push after 3 attempts." >&2
+          exit 1
