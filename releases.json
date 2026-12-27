@@ -15904,7 +15904,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-08-09T12:00:00Z",
-    "updated_at": "2026-12-27T15:18:32Z",
+    "updated_at": "2026-12-27T18:39:05Z",
     "published_at": "2026-12-27T13:26:28Z",
     "assets": [
       {
@@ -15982,7 +15982,7 @@
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/1.0.0.4",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/1.0.0.4",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 1.0.0.4\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/1.0.0.4/WeChatMac-1.0.0.4.dmg\n- Md5: 7b75e0279817a085ab06b607c172671d\n- Sha256: 54b7791ead89d6c3cb06ad2318abf3a1ff59628e3e71dcddeb82b9bbe0075deb\n- ContentLength: 9036941\n- LastModified: Sun, 27 Dec 2026 01:00:53 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\r\n\r\nDownload and integrity details are below.\r\n\r\nRelease details\r\n- DestVersion: 1.0.0.4\r\n\r\nSource and checksums\r\n- DownloadFrom: https://dldir1.qq.com/foxmail/Mac/WeChat_1.0.0.4_zh_CN.dmg\r\n- Md5: 7b75e0279817a085ab06b607c172671d\r\n- Sha256: 54b7791ead89d6c3cb06ad2318abf3a1ff59628e3e71dcddeb82b9bbe0075deb\r\n- ContentLength: 9036941\r\n- LastModified: Sun, 27 Dec 2026 01:00:53 GMT\r\n\r\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\r\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/499565886",
