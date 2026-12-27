@@ -15674,7 +15674,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-08-11T12:00:00Z",
-    "updated_at": "2026-12-27T15:18:28Z",
+    "updated_at": "2026-12-27T18:56:26Z",
     "published_at": "2026-12-27T13:26:46Z",
     "assets": [
       {
@@ -15752,7 +15752,7 @@
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/2.3.16.17",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/2.3.16.17",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 2.3.16.17\n- BuildVersion: 11026\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/2.3.16.17/WeChatMac-2.3.16.17.dmg\n- Md5: e6752ed4853edf6e5ce397fe191be403\n- Sha256: 78d6f02036deb43c5fa54646bf31d7285a3640a7c260268dccfe8f6d162f505f\n- ContentLength: 24360510\n- LastModified: Sun, 27 Dec 2026 12:53:46 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\r\n\r\nDownload and integrity details are below.\r\n\r\nRelease details\r\n- DestVersion: 2.3.16.17\r\n- BuildVersion: 11026\r\n\r\nSource and checksums\r\n- DownloadFrom: https://d-macjb.mac89.com/mac/201807/weixin_WEFT.dmg\r\n- Md5: e6752ed4853edf6e5ce397fe191be403\r\n- Sha256: 78d6f02036deb43c5fa54646bf31d7285a3640a7c260268dccfe8f6d162f505f\r\n- ContentLength: 24360510\r\n- LastModified: Sun, 27 Dec 2026 12:53:46 GMT\r\n\r\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\r\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/499580626",
