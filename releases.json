@@ -149,7 +149,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-12-26T22:49:42Z",
-    "updated_at": "2026-12-27T13:25:44Z",
+    "updated_at": "2026-12-27T13:25:50Z",
     "published_at": "2026-12-27T13:10:10Z",
     "assets": [
       {
@@ -187,6 +187,42 @@
         "created_at": "2026-12-27T13:10:15Z",
         "updated_at": "2026-12-27T13:10:34Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/1.0.0.3/WeChatMac-1.0.0.3.dmg"
+      },
+      {
+        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/952388083",
+        "id": 952388083,
+        "node_id": "RA_kwDOWg9AZs44xEnz",
+        "name": "WeChatMac-1.0.0.3.dmg.sha256",
+        "label": "",
+        "uploader": {
+          "login": "gitsethub",
+          "id": 75156883,
+          "node_id": "MDQ6VXNlcjc1MTU2ODgz",
+          "avatar_url": "https://avatars.githubusercontent.com/u/75156883?v=4",
+          "gravatar_id": "",
+          "url": "https://api.github.com/users/gitsethub",
+          "html_url": "https://github.com/gitsethub",
+          "followers_url": "https://api.github.com/users/gitsethub/followers",
+          "following_url": "https://api.github.com/users/gitsethub/following{/other_user}",
+          "gists_url": "https://api.github.com/users/gitsethub/gists{/gist_id}",
+          "starred_url": "https://api.github.com/users/gitsethub/starred{/owner}{/repo}",
+          "subscriptions_url": "https://api.github.com/users/gitsethub/subscriptions",
+          "organizations_url": "https://api.github.com/users/gitsethub/orgs",
+          "repos_url": "https://api.github.com/users/gitsethub/repos",
+          "events_url": "https://api.github.com/users/gitsethub/events{/privacy}",
+          "received_events_url": "https://api.github.com/users/gitsethub/received_events",
+          "type": "User",
+          "user_view_type": "public",
+          "site_admin": false
+        },
+        "content_type": "text/plain; charset=utf-8",
+        "state": "uploaded",
+        "size": 343,
+        "digest": "sha256:63af2b98c20f89327868117b1a20a42139820f1964ad37366b9f3e3cd3dd64dd",
+        "download_count": 0,
+        "created_at": "2026-12-27T13:25:50Z",
+        "updated_at": "2026-12-27T13:25:50Z",
+        "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/1.0.0.3/WeChatMac-1.0.0.3.dmg.sha256"
       }
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/1.0.0.3",
