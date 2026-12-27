@@ -34,7 +34,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-12-26T07:21:21Z",
-    "updated_at": "2026-12-26T07:23:29Z",
+    "updated_at": "2026-12-27T15:01:05Z",
     "published_at": "2026-12-26T07:23:29Z",
     "assets": [
       {
@@ -112,7 +112,7 @@
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/4.2.2.13",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/4.2.2.13",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 4.2.2.13\n- BuildVersion: 270861\n\nSource and checksums\n- DownloadFrom: https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.2.13_270861.dmg?t=1798103659\n- Md5: eac6ee29b4a6783c0d106f5bb18f324d\n- Sha256: b2b65d8a3d93bec9e001f281eaf106bc7ece45b71d5571f53e97a64099f83c97\n- ContentLength: 543266224\n- LastModified: Thu, 24 Dec 2026 09:20:44 GMT\n\nRelease Notes（更新说明）\n- 修复一些已知问题。\n- Rotate your video orientation during video calls\n- Fix some known issues\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\r\n\r\nDownload and integrity details are below.\r\n\r\nRelease details\r\n- DestVersion: 4.2.2.13\r\n- BuildVersion: 270861\r\n\r\nSource and checksums\r\n- DownloadFrom: https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.2.13_270861.dmg?t=1798103659\r\n- Md5: eac6ee29b4a6783c0d106f5bb18f324d\r\n- Sha256: b2b65d8a3d93bec9e001f281eaf106bc7ece45b71d5571f53e97a64099f83c97\r\n- ContentLength: 543266224\r\n- LastModified: Thu, 24 Dec 2026 09:20:44 GMT\r\n\r\nRelease Notes（更新说明）\r\n- 修复一些已知问题。\r\n- Rotate your video orientation during video calls\r\n- Fix some known issues\r\n\r\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\r\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/497926359",
@@ -6163,7 +6163,7 @@
         "state": "uploaded",
         "size": 483358679,
         "digest": "sha256:f40488335cd64422b7a4e144595da0b33cbc64ea8809278871a98b2de5dfed67",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-26T00:59:47Z",
         "updated_at": "2026-12-26T01:19:40Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.100/WeChatMac-4.1.8.100.dmg"
