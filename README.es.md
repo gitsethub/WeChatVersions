@@ -1,6 +1,6 @@
 > ⚠️ Aprovéchalo mientras puedas: el proyecto y los datos pueden desaparecer en cualquier momento.
 
-# Wechat For Macos Version Archive
+# WeChat for Macos Version Archive
 
 <sub>语言 / Languages: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md)</sub>
 
@@ -50,7 +50,7 @@ El siguiente GIF muestra el flujo completo de descarga:
 | Elemento | Convención | Ejemplo |
 | --- | --- | --- |
 | Tag | Número de versión de cuatro segmentos (`WeChatBundleVersion`) | `4.2.2.13` |
-| Título | `Wechat For Mac <versión> (<compilación>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| Título | `WeChat for Mac <versión> (<compilación>)` | `WeChat for Mac 4.2.2.13 (270861)` |
 | Archivos | `WeChatMac-<versión>.dmg` + `.sha256` | — |
 | Cuerpo | Líneas `Key: Value`, legibles por máquina | ver abajo |
 

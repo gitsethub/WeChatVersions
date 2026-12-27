@@ -1,6 +1,6 @@
 > ⚠️ 为避免项目 & 数据被和谐，且用且珍惜。
 
-# Wechat For Macos Version Archive
+# WeChat for Macos Version Archive
 
 <sub>语言 / Languages: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md)</sub>
 
@@ -50,7 +50,7 @@
 | 项目 | 规范 | 示例 |
 | --- | --- | --- |
 | Tag | 四段版本号（`WeChatBundleVersion`） | `4.2.2.13` |
-| 标题 | `Wechat For Mac <版本号> (<构建号>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| 标题 | `WeChat for Mac <版本号> (<构建号>)` | `WeChat for Mac 4.2.2.13 (270861)` |
 | 资产 | `WeChatMac-<版本号>.dmg` + `.sha256` | — |
 | 正文 | `Key: Value` 行，机器可解析 | 见下 |
 

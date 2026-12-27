@@ -1,6 +1,6 @@
 > ⚠️ Пользуйтесь, пока есть возможность — проект и данные могут быть удалены в любой момент.
 
-# Wechat For Macos Version Archive
+# WeChat for Macos Version Archive
 
 <sub>语言 / Languages: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md)</sub>
 
@@ -50,7 +50,7 @@
 | Элемент | Соглашение | Пример |
 | --- | --- | --- |
 | Тег | Четырёхсегментный номер версии (`WeChatBundleVersion`) | `4.2.2.13` |
-| Заголовок | `Wechat For Mac <версия> (<сборка>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| Заголовок | `WeChat for Mac <версия> (<сборка>)` | `WeChat for Mac 4.2.2.13 (270861)` |
 | Файлы | `WeChatMac-<версия>.dmg` + `.sha256` | — |
 | Тело | Строки `Key: Value`, машиночитаемые | см. ниже |
 

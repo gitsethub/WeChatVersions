@@ -701,9 +701,9 @@ def main() -> int:
             tag = f"{tag}_{suffix}"
         log(f"Release tag: {tag}")
 
-        title = f"Wechat For Mac {tag}"
+        title = f"WeChat for Mac {tag}"
         if build_version:
-            title = f"Wechat For Mac {tag} ({build_version})"
+            title = f"WeChat for Mac {tag} ({build_version})"
         notes_content = build_release_notes(
             tag,
             build_version,

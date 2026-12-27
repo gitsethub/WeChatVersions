@@ -1,6 +1,6 @@
 > ⚠️ プロジェクトとデータが削除される可能性があります。今のうちにご活用ください。
 
-# Wechat For Macos Version Archive
+# WeChat for Macos Version Archive
 
 <sub>语言 / Languages: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [Français](README.fr.md) · [Español](README.es.md) · [Русский](README.ru.md) · [한국어](README.ko.md)</sub>
 
@@ -50,7 +50,7 @@ Releases を探す必要はありません。Web 版の**ダウンロードセ�
 | 項目 | 規約 | 例 |
 | --- | --- | --- |
 | Tag | 4 段のバージョン番号（`WeChatBundleVersion`） | `4.2.2.13` |
-| タイトル | `Wechat For Mac <バージョン> (<ビルド番号>)` | `Wechat For Mac 4.2.2.13 (270861)` |
+| タイトル | `WeChat for Mac <バージョン> (<ビルド番号>)` | `WeChat for Mac 4.2.2.13 (270861)` |
 | アセット | `WeChatMac-<バージョン>.dmg` + `.sha256` | — |
 | 本文 | `Key: Value` 行、機械可読 | 下記参照 |
 

@@ -1,4 +1,4 @@
-name: Wechat Dest Version
+name: WeChat Dest Version
 
 on:
   schedule:
