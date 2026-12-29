@@ -3633,7 +3633,7 @@
         "state": "uploaded",
         "size": 509508392,
         "digest": "sha256:92d02efd9f0ad775de6b1ebabdb8ec73f024655e7e46f6bb0ef494e2b197b96b",
-        "download_count": 1,
+        "download_count": 2,
         "created_at": "2026-12-25T14:08:05Z",
         "updated_at": "2026-12-25T14:23:36Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.29/WeChatMac-4.1.12.29.dmg"
