@@ -2,10 +2,10 @@ name: WeChat Dest Version
 
 on:
   schedule:
-    # 北京时间 03:17（UTC 19:17），避开整点高峰
-    - cron: '17 19 * * *'
-    # 北京时间 15:17（UTC 07:17），避开整点高峰
-    - cron: '17 7 * * *'
+    # 北京时间 00:00（UTC 16:00）
+    - cron: '0 16 * * *'
+    # 北京时间 12:00（UTC 04:00）
+    - cron: '0 4 * * *'
   # 手动新增/编辑/删除 Release 后立即同步站点缓存；删除时并清理残留 tag。
   # （工作流自身用 GITHUB_TOKEN 创建 Release，不会触发下游运行，无循环风险。）
   release:
