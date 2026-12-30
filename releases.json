@@ -4323,7 +4323,7 @@
         "state": "uploaded",
         "size": 494293679,
         "digest": "sha256:846b59743d009a8d5f57eaf4d5b57e2199656a6642639df9de2b9dccc9c04bb3",
-        "download_count": 1,
+        "download_count": 3,
         "created_at": "2026-12-25T13:54:01Z",
         "updated_at": "2026-12-25T14:00:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.54/WeChatMac-4.1.11.54.dmg"
