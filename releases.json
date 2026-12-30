@@ -16019,7 +16019,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-08-10T12:00:00Z",
-    "updated_at": "2026-12-27T18:11:32Z",
+    "updated_at": "2026-12-30T15:33:29Z",
     "published_at": "2026-12-27T13:26:25Z",
     "assets": [
       {
@@ -16059,9 +16059,9 @@
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.0.4/WeChatMac-2.3.0.4.dmg"
       },
       {
-        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/952391569",
-        "id": 952391569,
-        "node_id": "RA_kwDOWg9AZs44xFeR",
+        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/972486588",
+        "id": 972486588,
+        "node_id": "RA_kwDOWg9AZs459ve8",
         "name": "WeChatMac-2.3.0.4.dmg.sha256",
         "label": "",
         "uploader": {
@@ -16085,13 +16085,13 @@
           "user_view_type": "public",
           "site_admin": false
         },
-        "content_type": "text/plain; charset=utf-8",
+        "content_type": "text/plain",
         "state": "uploaded",
-        "size": 363,
-        "digest": "sha256:6d37f5692d7c3fa235e61fcd73b41ee10954e18e0050f937b3b660fbf2dee9fd",
-        "download_count": 6,
-        "created_at": "2026-12-27T13:26:41Z",
-        "updated_at": "2026-12-27T13:26:42Z",
+        "size": 331,
+        "digest": "sha256:0ab895779882fdf1230da93b4c14e29da4327176ceaf8a45e44644aa7fe6d636",
+        "download_count": 0,
+        "created_at": "2026-12-30T15:33:28Z",
+        "updated_at": "2026-12-30T15:33:29Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.0.4/WeChatMac-2.3.0.4.dmg.sha256"
       }
     ],
