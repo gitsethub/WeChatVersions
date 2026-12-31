@@ -11913,7 +11913,7 @@
         "state": "uploaded",
         "size": 368309600,
         "digest": "sha256:d698ecf636490cc8a57a545aae58fa6bcba51178f3db434f1b2867aabc235c04",
-        "download_count": 7,
+        "download_count": 8,
         "created_at": "2026-12-25T10:31:30Z",
         "updated_at": "2026-12-25T10:33:32Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.6.18/WeChatMac-3.8.6.18.dmg"
