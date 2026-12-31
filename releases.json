@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 339,
         "digest": "sha256:c2ac388c1e94caf6a432eab04d93aa2830e9cad23f5782c6f91c700c3207ac34",
-        "download_count": 10,
+        "download_count": 12,
         "created_at": "2026-12-30T14:40:52Z",
         "updated_at": "2026-12-30T14:40:53Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.28/WeChatMac-4.1.5.28.dmg.sha256"
@@ -219,7 +219,7 @@
         "state": "uploaded",
         "size": 328,
         "digest": "sha256:4cd08815506b237025aa32ef3e2c94409b462a4c6189a7351f4ecd1cb569f456",
-        "download_count": 5,
+        "download_count": 7,
         "created_at": "2026-12-30T15:29:09Z",
         "updated_at": "2026-12-30T15:29:18Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.22.18/WeChatMac-2.3.22.18.dmg.sha256"
@@ -334,7 +334,7 @@
         "state": "uploaded",
         "size": 374,
         "digest": "sha256:ab52a46d9b9275afb98a6e48f829f088784b9ec441982ebcefff4f1e58be1a6c",
-        "download_count": 10,
+        "download_count": 13,
         "created_at": "2026-12-26T07:23:11Z",
         "updated_at": "2026-12-26T07:23:12Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.2.13/WeChatMac-4.2.2.13.dmg.sha256"
@@ -413,7 +413,7 @@
         "state": "uploaded",
         "size": 540216393,
         "digest": "sha256:c621be64eea9d87247d3972a6b9fd2f4c168a0b39c13b71b9b6d53150e28d380",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:44:30Z",
         "updated_at": "2026-12-26T01:53:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.2.9/WeChatMac-4.2.2.9.dmg"
@@ -449,7 +449,7 @@
         "state": "uploaded",
         "size": 366,
         "digest": "sha256:a8e1bb7d7ef6674acb79e8b9b37913850cff8586927d31220cf7088a95cfbcda",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:23:28Z",
         "updated_at": "2026-12-30T16:23:29Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.2.9/WeChatMac-4.2.2.9.dmg.sha256"
@@ -564,7 +564,7 @@
         "state": "uploaded",
         "size": 376,
         "digest": "sha256:723cb7c89c2fba49f7dbbb63ea3cd2eb5ae3bea2a10ff6ac7d5888025d6a4a2a",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:23:25Z",
         "updated_at": "2026-12-30T16:23:25Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.100/WeChatMac-4.2.1.100.dmg.sha256"
@@ -643,7 +643,7 @@
         "state": "uploaded",
         "size": 523648339,
         "digest": "sha256:435687d493b4a9e7658466ee829c6bd9e77a17dcad76119951ee4455dc18e3f3",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:44:30Z",
         "updated_at": "2026-12-26T01:56:07Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.99/WeChatMac-4.2.1.99.dmg"
@@ -679,7 +679,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:95df918f8b8d17666143f68e1a70b7547a02550bfc84ac5cba630fe1b2055500",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:23:25Z",
         "updated_at": "2026-12-30T16:23:26Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.99/WeChatMac-4.2.1.99.dmg.sha256"
@@ -758,7 +758,7 @@
         "state": "uploaded",
         "size": 523594295,
         "digest": "sha256:fff298c92a460bb3cdc2a2695f04b1aeab7228167f51f47a3333c226252de92a",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:51:49Z",
         "updated_at": "2026-12-26T01:59:59Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.98/WeChatMac-4.2.1.98.dmg"
@@ -794,7 +794,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:e5abdd14389415f5205f111bd9d4bce17c889f26e228cce99c962584dd1e6711",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:23:46Z",
         "updated_at": "2026-12-30T16:23:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.98/WeChatMac-4.2.1.98.dmg.sha256"
@@ -873,7 +873,7 @@
         "state": "uploaded",
         "size": 523587155,
         "digest": "sha256:3410fa0befe066e5eac21967b68b6a4d0d3951d1ecbf752610b901861890ad47",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:53:33Z",
         "updated_at": "2026-12-26T02:00:19Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.96/WeChatMac-4.2.1.96.dmg"
@@ -909,7 +909,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:8e057fc00ffa9d355007d1c68b906c38efe068ade16893b2409af689d5eba876",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:23:43Z",
         "updated_at": "2026-12-30T16:23:43Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.96/WeChatMac-4.2.1.96.dmg.sha256"
@@ -988,7 +988,7 @@
         "state": "uploaded",
         "size": 521669561,
         "digest": "sha256:1535819da0a2ce92212f48c433a4312e0774236662cf11d9ed3c97fe78560045",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:56:19Z",
         "updated_at": "2026-12-26T02:19:04Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.12/WeChatMac-4.2.1.12.dmg"
@@ -1024,7 +1024,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:4f720f8ca4494c26e024007fee2d9bc1da0ca03fc9f2b020f3f58f1b1f22539c",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:23:46Z",
         "updated_at": "2026-12-30T16:23:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.12/WeChatMac-4.2.1.12.dmg.sha256"
@@ -1103,7 +1103,7 @@
         "state": "uploaded",
         "size": 518905310,
         "digest": "sha256:d1ce6b8ee1782a6652e08b8382db37cf5bb661c3a28965e0190895e000691e13",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:56:45Z",
         "updated_at": "2026-12-26T02:29:15Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.9/WeChatMac-4.2.1.9.dmg"
@@ -1139,7 +1139,7 @@
         "state": "uploaded",
         "size": 366,
         "digest": "sha256:4d08c17f0ef6297e0a96c5257529d87d3d3ed4824c5458d92b12c1f33b4a4bf6",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:00Z",
         "updated_at": "2026-12-30T16:24:01Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.1.9/WeChatMac-4.2.1.9.dmg.sha256"
@@ -1254,7 +1254,7 @@
         "state": "uploaded",
         "size": 340,
         "digest": "sha256:9d00865a54811f649a5545d082da37204d40986cff2c192b770dbf928a506ebe",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:00Z",
         "updated_at": "2026-12-30T16:24:01Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.54/WeChatMac-4.2.0.54.dmg.sha256"
@@ -1333,7 +1333,7 @@
         "state": "uploaded",
         "size": 535568486,
         "digest": "sha256:2051a085e86345846e42d8ff218b08589f9f87f5db27acfd2e51d4989d5e07bd",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:00:29Z",
         "updated_at": "2026-12-26T02:06:00Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.52/WeChatMac-4.2.0.52.dmg"
@@ -1369,7 +1369,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:cd02f4c3632a1b1f26639b3dce585198aaeb9e823411fb29c41be77325ac5ff4",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:04Z",
         "updated_at": "2026-12-30T16:24:04Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.52/WeChatMac-4.2.0.52.dmg.sha256"
@@ -1448,7 +1448,7 @@
         "state": "uploaded",
         "size": 544809785,
         "digest": "sha256:e47d5e1c1109b271cc8f97ae6bb9fa6726eb768c4eb9ee604bac79d552a3b124",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:06:19Z",
         "updated_at": "2026-12-26T02:30:20Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.17/WeChatMac-4.2.0.17.dmg"
@@ -1484,7 +1484,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:c873d943fdbed84e669f9e87298f17d2bcf4d777b91f07850fa5ad3461346333",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:21Z",
         "updated_at": "2026-12-30T16:24:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.17/WeChatMac-4.2.0.17.dmg.sha256"
@@ -1563,7 +1563,7 @@
         "state": "uploaded",
         "size": 544247217,
         "digest": "sha256:077b99658e2d2083458a181f6de21ac9442fef8479635e367afdb0e4b1be5f22",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:06:46Z",
         "updated_at": "2026-12-26T02:24:52Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.16/WeChatMac-4.2.0.16.dmg"
@@ -1599,7 +1599,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:022a4ceec3ac92a872be51482875b4ee820079648552fa25e8c10e08951caa78",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:20Z",
         "updated_at": "2026-12-30T16:24:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.16/WeChatMac-4.2.0.16.dmg.sha256"
@@ -1678,7 +1678,7 @@
         "state": "uploaded",
         "size": 544189357,
         "digest": "sha256:413f2425dfb388c73ed74a172301daac6ceba17ec53e59789f0b870723744b66",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:19:13Z",
         "updated_at": "2026-12-26T02:23:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.12/WeChatMac-4.2.0.12.dmg"
@@ -1714,7 +1714,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:a3cb43713c6016e1c77e38a80e8839eef034af440c481e7c9be0ba3b00e66580",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:26Z",
         "updated_at": "2026-12-30T16:24:26Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.12/WeChatMac-4.2.0.12.dmg.sha256"
@@ -1793,7 +1793,7 @@
         "state": "uploaded",
         "size": 544160913,
         "digest": "sha256:d64b5458eaf4d31537e52034d4d8d669522e11f97ecd8cf4796be47cde74f063",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:23:42Z",
         "updated_at": "2026-12-26T02:46:10Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.9/WeChatMac-4.2.0.9.dmg"
@@ -1829,7 +1829,7 @@
         "state": "uploaded",
         "size": 366,
         "digest": "sha256:59e269f201645fed0cc3bf0503bde12e0f2d3eb7431051bda8b779221b0c9b23",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:36Z",
         "updated_at": "2026-12-30T16:24:37Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.2.0.9/WeChatMac-4.2.0.9.dmg.sha256"
@@ -1944,7 +1944,7 @@
         "state": "uploaded",
         "size": 342,
         "digest": "sha256:a762a801085c7e170858cd1396bdfa92dab9c905f9993b32efe2ad4bdb9cf28a",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:35Z",
         "updated_at": "2026-12-30T16:24:35Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.55/WeChatMac-4.1.15.55.dmg.sha256"
@@ -2023,7 +2023,7 @@
         "state": "uploaded",
         "size": 531873259,
         "digest": "sha256:a51d3f1bc7f47f204865270659806ed32fbb0ff3acade9b8952d4d403682a0b9",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T15:05:51Z",
         "updated_at": "2026-12-25T15:22:29Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.54/WeChatMac-4.1.15.54.dmg"
@@ -2059,7 +2059,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:c38f1762799a49e2c7e0ca1af30b8f5f801c84739a1784cec2aa1fe076d73623",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:44Z",
         "updated_at": "2026-12-30T16:24:44Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.54/WeChatMac-4.1.15.54.dmg.sha256"
@@ -2138,7 +2138,7 @@
         "state": "uploaded",
         "size": 531727579,
         "digest": "sha256:1062f7d8efc74bde3e6a0eea5a09266665a5aae0e77dfddf7441140da8627167",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T15:02:00Z",
         "updated_at": "2026-12-25T15:17:41Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.53/WeChatMac-4.1.15.53.dmg"
@@ -2174,7 +2174,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:7d6e1f35f174a7d2108e98bc5e36959e5d2b3e902ac6d4c3203740b41b1aa5ce",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:51Z",
         "updated_at": "2026-12-30T16:24:52Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.53/WeChatMac-4.1.15.53.dmg.sha256"
@@ -2253,7 +2253,7 @@
         "state": "uploaded",
         "size": 530673215,
         "digest": "sha256:d87de447a43cd2d59aef441d3a8b32aad255427289581afcffc90aee0735dfc2",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:57:25Z",
         "updated_at": "2026-12-25T15:18:41Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.22/WeChatMac-4.1.15.22.dmg"
@@ -2289,7 +2289,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:7993a94416335febddd431939b1bb3127aebec0a4ad01636a7091ed39dcb09d3",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:24:54Z",
         "updated_at": "2026-12-30T16:24:54Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.22/WeChatMac-4.1.15.22.dmg.sha256"
@@ -2368,7 +2368,7 @@
         "state": "uploaded",
         "size": 530712167,
         "digest": "sha256:b73319ea3ef7f5f2f6f1403b0bed87ac75b5f5b70f0951ea61bad2d9449857f8",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:56:41Z",
         "updated_at": "2026-12-25T15:05:36Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.20/WeChatMac-4.1.15.20.dmg"
@@ -2404,7 +2404,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:8f700ae56d8122af8dd4afb4db1b0978c0d4e544448a794c1a4445270526aa90",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:01Z",
         "updated_at": "2026-12-30T16:25:02Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.20/WeChatMac-4.1.15.20.dmg.sha256"
@@ -2483,7 +2483,7 @@
         "state": "uploaded",
         "size": 530711963,
         "digest": "sha256:78e27c3a7feb32a8af7911582f966b5aba37e86f177ce508a473ef971174c777",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:51:50Z",
         "updated_at": "2026-12-25T14:57:07Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.19/WeChatMac-4.1.15.19.dmg"
@@ -2519,7 +2519,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:e7731700fa1f86883745fe3e1a9a86ffec22e3bd28ac1d5a921f45ede7ca75b0",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:10Z",
         "updated_at": "2026-12-30T16:25:10Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.19/WeChatMac-4.1.15.19.dmg.sha256"
@@ -2598,7 +2598,7 @@
         "state": "uploaded",
         "size": 530700743,
         "digest": "sha256:fc2e4b80ed3366ef7e53e39dc3878699155e95db995a8cdb1748db6f470a43f6",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:51:34Z",
         "updated_at": "2026-12-25T14:56:27Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.17/WeChatMac-4.1.15.17.dmg"
@@ -2634,7 +2634,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:968e14104ea11e24537568307f0c8320ab14d7247c92eb94b1c8dd5e96db6307",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:14Z",
         "updated_at": "2026-12-30T16:25:14Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.17/WeChatMac-4.1.15.17.dmg.sha256"
@@ -2713,7 +2713,7 @@
         "state": "uploaded",
         "size": 530725055,
         "digest": "sha256:29108a53406798548b1698473e3d81d4ed329926e273a46d70612913f31cf07f",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:46:22Z",
         "updated_at": "2026-12-25T14:51:27Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.14/WeChatMac-4.1.15.14.dmg"
@@ -2749,7 +2749,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:aa56d9bd8527659caeefadedfcaac069e8527e40109ed83bdbacb28a57f1a603",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:26Z",
         "updated_at": "2026-12-30T16:25:26Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.15.14/WeChatMac-4.1.15.14.dmg.sha256"
@@ -2864,7 +2864,7 @@
         "state": "uploaded",
         "size": 342,
         "digest": "sha256:25fcceff111061c08d2b6baee9739e94b389a7de40cc9a15de891c51618a8aaa",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:23Z",
         "updated_at": "2026-12-30T16:25:23Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.63/WeChatMac-4.1.13.63.dmg.sha256"
@@ -2943,7 +2943,7 @@
         "state": "uploaded",
         "size": 520388487,
         "digest": "sha256:42ce3028be7f49dc1b5b5c3f5c9aee31456f45020a68b99ed204698759f5ffc7",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:29:01Z",
         "updated_at": "2026-12-26T02:34:45Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.61/WeChatMac-4.1.13.61.dmg"
@@ -2979,7 +2979,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:1aeeab1e032520ce9b51fb8e20fa507fe1d66b474d80fea75fb4c91d376c23a1",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:33Z",
         "updated_at": "2026-12-30T16:25:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.61/WeChatMac-4.1.13.61.dmg.sha256"
@@ -3058,7 +3058,7 @@
         "state": "uploaded",
         "size": 520386747,
         "digest": "sha256:0ecf1cc79c77e44b201fd6b70ebb09742b32461f13ea0a396bc1ec92063f367d",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:29:24Z",
         "updated_at": "2026-12-26T02:34:58Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.60/WeChatMac-4.1.13.60.dmg"
@@ -3094,7 +3094,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:da8c1d848ba0f3a0ceb6b9c2a4cd28dc154f04ecf020569c539510a7e3c6bf29",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:43Z",
         "updated_at": "2026-12-30T16:25:43Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.60/WeChatMac-4.1.13.60.dmg.sha256"
@@ -3173,7 +3173,7 @@
         "state": "uploaded",
         "size": 520532091,
         "digest": "sha256:e39cebb400c62a29087cdf81411311ef83e79abe151df5d285a99612739374e9",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:30:44Z",
         "updated_at": "2026-12-26T02:49:38Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.59/WeChatMac-4.1.13.59.dmg"
@@ -3209,7 +3209,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:cf131683970f9fc1351ae514e6fb75c64aa359f51919eb213a85bc723275b9ca",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:45Z",
         "updated_at": "2026-12-30T16:25:45Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.59/WeChatMac-4.1.13.59.dmg.sha256"
@@ -3288,7 +3288,7 @@
         "state": "uploaded",
         "size": 521477708,
         "digest": "sha256:8ac5734e173fb457c915a9fd56d8c360ca284328d765219feafb3ba7e767a09e",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:35:04Z",
         "updated_at": "2026-12-26T03:01:08Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.11/WeChatMac-4.1.13.11.dmg"
@@ -3324,7 +3324,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:5a3693bfcdeedcdff38c55854c5ef3551070f4d8735dba61c556ffa990ffe937",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:25:53Z",
         "updated_at": "2026-12-30T16:25:54Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.11/WeChatMac-4.1.13.11.dmg.sha256"
@@ -3403,7 +3403,7 @@
         "state": "uploaded",
         "size": 521406036,
         "digest": "sha256:9240480327cdd21e66e9c0a58fe0e2d4444da625166871be37c8b8a02c3ad7a8",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:35:18Z",
         "updated_at": "2026-12-26T03:01:05Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.10/WeChatMac-4.1.13.10.dmg"
@@ -3439,7 +3439,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:847694cd40439ae2b745d86e7f80f0c94153f7bbc84d66b5dfa89ef19bac368b",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:05Z",
         "updated_at": "2026-12-30T16:26:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.10/WeChatMac-4.1.13.10.dmg.sha256"
@@ -3518,7 +3518,7 @@
         "state": "uploaded",
         "size": 520910395,
         "digest": "sha256:5e3792a96f8266957c24aa791dacec1740fd2c81f2dc1187d7ba70f71e22c1c8",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:46:20Z",
         "updated_at": "2026-12-26T02:50:03Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.8/WeChatMac-4.1.13.8.dmg"
@@ -3554,7 +3554,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:38e5ceacbba66c0ea77e97d9ba05705f15545086cf1347466cb014a621190ca8",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:03Z",
         "updated_at": "2026-12-30T16:26:03Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.8/WeChatMac-4.1.13.8.dmg.sha256"
@@ -3633,7 +3633,7 @@
         "state": "uploaded",
         "size": 520850131,
         "digest": "sha256:0ff0582863797d98b9ae5889171a811345b933fcb9329cd1f230588d5dd89f7b",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T02:49:48Z",
         "updated_at": "2026-12-26T02:55:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.7/WeChatMac-4.1.13.7.dmg"
@@ -3669,7 +3669,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:187c50682d4bc7b3553f9d44c12e8af9e6716eab90b750daaa766eb76e5c9ca7",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:11Z",
         "updated_at": "2026-12-30T16:26:11Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.13.7/WeChatMac-4.1.13.7.dmg.sha256"
@@ -3784,7 +3784,7 @@
         "state": "uploaded",
         "size": 342,
         "digest": "sha256:95d2a1426f7f8fc70ce7d7d822f8407cabd68cfa15de41fec3dabca0903b0cea",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:18Z",
         "updated_at": "2026-12-30T16:26:18Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.53/WeChatMac-4.1.12.53.dmg.sha256"
@@ -3863,7 +3863,7 @@
         "state": "uploaded",
         "size": 509508392,
         "digest": "sha256:92d02efd9f0ad775de6b1ebabdb8ec73f024655e7e46f6bb0ef494e2b197b96b",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-12-25T14:08:05Z",
         "updated_at": "2026-12-25T14:23:36Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.29/WeChatMac-4.1.12.29.dmg"
@@ -3899,7 +3899,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:3bcb0c11e01769beaaa7dee23d2579a3ad6534f739f607e54490d50d2d0f2784",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:24Z",
         "updated_at": "2026-12-30T16:26:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.29/WeChatMac-4.1.12.29.dmg.sha256"
@@ -3978,7 +3978,7 @@
         "state": "uploaded",
         "size": 509675192,
         "digest": "sha256:ef5335b6986082107889caeb77667ee3f082130f8d9c46fc42748b8dca1b762a",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:01:55Z",
         "updated_at": "2026-12-25T14:08:36Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.28/WeChatMac-4.1.12.28.dmg"
@@ -4014,7 +4014,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:530dc016202853a7d891026fb271ff68f848e09e0cb3eab4bea7c14443055d32",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:33Z",
         "updated_at": "2026-12-30T16:26:34Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.28/WeChatMac-4.1.12.28.dmg.sha256"
@@ -4093,7 +4093,7 @@
         "state": "uploaded",
         "size": 509679172,
         "digest": "sha256:8db40a7a80337e88baa50741372ccf75134bf3146db44de889b28b62884c45f2",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:00:46Z",
         "updated_at": "2026-12-25T14:07:51Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.27/WeChatMac-4.1.12.27.dmg"
@@ -4129,7 +4129,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:62915433a834daea1a4ae23d038abac78dfda75da8d26b4c675e756b6e09c72e",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:33Z",
         "updated_at": "2026-12-30T16:26:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.27/WeChatMac-4.1.12.27.dmg.sha256"
@@ -4208,7 +4208,7 @@
         "state": "uploaded",
         "size": 509545368,
         "digest": "sha256:b6de67bdb8d660ae5b0650e0442ee4e4bafad1ad7454234ab9c3ab46ee0a234e",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T14:00:13Z",
         "updated_at": "2026-12-25T14:08:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.26/WeChatMac-4.1.12.26.dmg"
@@ -4244,7 +4244,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:8525750bbeb4734b0f21da8a8d8c737742082dcc13afa8a837cba2161f5b56c1",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:48Z",
         "updated_at": "2026-12-30T16:26:48Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.26/WeChatMac-4.1.12.26.dmg.sha256"
@@ -4323,7 +4323,7 @@
         "state": "uploaded",
         "size": 509546260,
         "digest": "sha256:1048b2374c9507ce557c831f0df425cd04af5116bde99a522827741f6cf4fa8f",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:59:45Z",
         "updated_at": "2026-12-25T14:21:09Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.25/WeChatMac-4.1.12.25.dmg"
@@ -4359,7 +4359,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:a7b31746441e8569437257b4f1d647f46839100dbbd1e2492f48bbde1f6d6436",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:55Z",
         "updated_at": "2026-12-30T16:26:55Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.12.25/WeChatMac-4.1.12.25.dmg.sha256"
@@ -4474,7 +4474,7 @@
         "state": "uploaded",
         "size": 342,
         "digest": "sha256:fff759662bcb40daa1bd3134bc614c632a8ad185676a0b4bb8894a403d9776be",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:26:49Z",
         "updated_at": "2026-12-30T16:26:49Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.55/WeChatMac-4.1.11.55.dmg.sha256"
@@ -4553,7 +4553,7 @@
         "state": "uploaded",
         "size": 494293679,
         "digest": "sha256:846b59743d009a8d5f57eaf4d5b57e2199656a6642639df9de2b9dccc9c04bb3",
-        "download_count": 6,
+        "download_count": 7,
         "created_at": "2026-12-25T13:54:01Z",
         "updated_at": "2026-12-25T14:00:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.54/WeChatMac-4.1.11.54.dmg"
@@ -4589,7 +4589,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:69d05a4e8203472b3b79ef3abe4adef85ae4efe128d4da60ea6725636d9eb039",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:08Z",
         "updated_at": "2026-12-30T16:27:09Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.54/WeChatMac-4.1.11.54.dmg.sha256"
@@ -4668,7 +4668,7 @@
         "state": "uploaded",
         "size": 494489257,
         "digest": "sha256:ea80413fca0ea09eb4241e333a8f09862d33c6c967e6ab66244fd474e6ab4115",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:53:41Z",
         "updated_at": "2026-12-25T14:00:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.53/WeChatMac-4.1.11.53.dmg"
@@ -4704,7 +4704,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:4210b006e33137aebdae30dd1fad99141e38d94eebbbb057bdf7a9ce13173ee2",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:06Z",
         "updated_at": "2026-12-30T16:27:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.53/WeChatMac-4.1.11.53.dmg.sha256"
@@ -4783,7 +4783,7 @@
         "state": "uploaded",
         "size": 494487520,
         "digest": "sha256:56bcbc597c69e7d4c7f0d768f65847ec8aae4205e943590a162b0b87d2c68e31",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:46:40Z",
         "updated_at": "2026-12-25T13:53:54Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.52/WeChatMac-4.1.11.52.dmg"
@@ -4819,7 +4819,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:caae550ab891fe64fff433ed5da89c85461236b70959b6d7a51289b3487ed2e4",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:13Z",
         "updated_at": "2026-12-30T16:27:13Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.52/WeChatMac-4.1.11.52.dmg.sha256"
@@ -4898,7 +4898,7 @@
         "state": "uploaded",
         "size": 510967285,
         "digest": "sha256:aaf6bd3cf6ffc12fddd73ce2d36cfcf82278997a2b09bad3d3b43a365f60a8e6",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:46:36Z",
         "updated_at": "2026-12-25T13:53:34Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.51/WeChatMac-4.1.11.51.dmg"
@@ -4934,7 +4934,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:bbaea54a8dbce3b1bc372ffce1af2ff6d2a521b2830bd80f75aa5fac7393ee52",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:23Z",
         "updated_at": "2026-12-30T16:27:23Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.51/WeChatMac-4.1.11.51.dmg.sha256"
@@ -5013,7 +5013,7 @@
         "state": "uploaded",
         "size": 494461813,
         "digest": "sha256:ebda8533ec85c9f92741d1178ac197efbec9856cae056842e7521b2bf6685e62",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-12-25T13:46:34Z",
         "updated_at": "2026-12-25T13:54:07Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.23/WeChatMac-4.1.11.23.dmg"
@@ -5049,7 +5049,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:5d86f32b97b8dd5a4513f985b88555a5028c620a2afd82e87ab3180a744c8994",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:26Z",
         "updated_at": "2026-12-30T16:27:26Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.23/WeChatMac-4.1.11.23.dmg.sha256"
@@ -5128,7 +5128,7 @@
         "state": "uploaded",
         "size": 494432482,
         "digest": "sha256:a229eece2bc260f70e1618c59051f6f1abb2c3e9473929f8cbf6b2c7f9462bcc",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:41:44Z",
         "updated_at": "2026-12-25T13:46:34Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.21/WeChatMac-4.1.11.21.dmg"
@@ -5164,7 +5164,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:1f0701ebc4c57cf09f378341cdf306345890fa36f40adb60ab8b6eac4237d348",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:31Z",
         "updated_at": "2026-12-30T16:27:32Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.21/WeChatMac-4.1.11.21.dmg.sha256"
@@ -5243,7 +5243,7 @@
         "state": "uploaded",
         "size": 494386677,
         "digest": "sha256:eaf4d1577d4b7340035f8a5e4adf3905e274224a5ae5da48ed50d4ffd6d5556e",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:41:23Z",
         "updated_at": "2026-12-25T13:46:30Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.16/WeChatMac-4.1.11.16.dmg"
@@ -5279,7 +5279,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:6e45eba24e27002ecba911a00c9ecf1d7f96045b873c4c7f37a15147f4ca9f78",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:42Z",
         "updated_at": "2026-12-30T16:27:42Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.11.16/WeChatMac-4.1.11.16.dmg.sha256"
@@ -5394,7 +5394,7 @@
         "state": "uploaded",
         "size": 342,
         "digest": "sha256:1cfcbf5cf6f2f58ee71a49d927e76e0b76e2711e7d37c3d713c0e7221f4873e3",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:42Z",
         "updated_at": "2026-12-30T16:27:42Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.10.53/WeChatMac-4.1.10.53.dmg.sha256"
@@ -5473,7 +5473,7 @@
         "state": "uploaded",
         "size": 490691923,
         "digest": "sha256:229ef91360297c5588380a31af5d72ae3e2a5efb39ea366c866afb59c5b05923",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:27:29Z",
         "updated_at": "2026-12-25T13:41:37Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.10.31/WeChatMac-4.1.10.31.dmg"
@@ -5509,7 +5509,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:ac371edf4bf54654a779fb83037194e0bee0e70b1f80df2e53f14793035c0c80",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:49Z",
         "updated_at": "2026-12-30T16:27:49Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.10.31/WeChatMac-4.1.10.31.dmg.sha256"
@@ -5588,7 +5588,7 @@
         "state": "uploaded",
         "size": 490249232,
         "digest": "sha256:d88b86bba05bd0e4feb41f5057315990919fd41b84b86f36835bb83ba08b6d21",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:27:30Z",
         "updated_at": "2026-12-25T13:59:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.10.24/WeChatMac-4.1.10.24.dmg"
@@ -5624,7 +5624,7 @@
         "state": "uploaded",
         "size": 372,
         "digest": "sha256:e8a74f4bf7daa4d0a1c6532d62dc35e0bb86071c51d7af3f6e24917caeed0794",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:28:02Z",
         "updated_at": "2026-12-30T16:28:02Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.10.24/WeChatMac-4.1.10.24.dmg.sha256"
@@ -5739,7 +5739,7 @@
         "state": "uploaded",
         "size": 340,
         "digest": "sha256:2ed45f35d995becfbe0f1f215e3aaf26e1cc7756225d0a56a82f587395718ec4",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:27:58Z",
         "updated_at": "2026-12-30T16:27:59Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.58/WeChatMac-4.1.9.58.dmg.sha256"
@@ -5818,7 +5818,7 @@
         "state": "uploaded",
         "size": 488675229,
         "digest": "sha256:531f5dc9c4ccae49575b80ab86e1badc63e4fec4df5334cfcf1f2ce69767c555",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:12:56Z",
         "updated_at": "2026-12-25T13:21:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.57/WeChatMac-4.1.9.57.dmg"
@@ -5854,7 +5854,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:eeb6191cdd2b649ced4073ea77b3d0fdf3431de43c2a1e1e816c87c27710f383",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:28:18Z",
         "updated_at": "2026-12-30T16:28:18Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.57/WeChatMac-4.1.9.57.dmg.sha256"
@@ -5933,7 +5933,7 @@
         "state": "uploaded",
         "size": 487767101,
         "digest": "sha256:cc23c798065da4c7edf8f60513881d185ec508df9902f71c55060e516e89224f",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:12:40Z",
         "updated_at": "2026-12-25T13:25:51Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.31/WeChatMac-4.1.9.31.dmg"
@@ -5969,7 +5969,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:624d849cf8f2f2eaacd34370e56e5317042f02a1704ee18a83ffff8ae4406373",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:28:27Z",
         "updated_at": "2026-12-30T16:28:28Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.31/WeChatMac-4.1.9.31.dmg.sha256"
@@ -6048,7 +6048,7 @@
         "state": "uploaded",
         "size": 487042399,
         "digest": "sha256:18c42b3dc5658b9fc2a9c7beaa14868ba905779590743be964a73bb165c9fe86",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:04:15Z",
         "updated_at": "2026-12-25T13:13:12Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.27/WeChatMac-4.1.9.27.dmg"
@@ -6084,7 +6084,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:879e837e7c8aa4f3ac7625d028d81d35bbfaf18eaf5ad7c41fef14f2b26a9b1f",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:28:44Z",
         "updated_at": "2026-12-30T16:28:44Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.27/WeChatMac-4.1.9.27.dmg.sha256"
@@ -6163,7 +6163,7 @@
         "state": "uploaded",
         "size": 486907662,
         "digest": "sha256:390513f0c3c70fed2c72d46d56f4dbe4f2a773db718064e79c2e790d4208400b",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T13:04:13Z",
         "updated_at": "2026-12-25T13:12:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.26/WeChatMac-4.1.9.26.dmg"
@@ -6199,7 +6199,7 @@
         "state": "uploaded",
         "size": 369,
         "digest": "sha256:2bcec9177a3524d18f529f0a86719631a91b12a2ab5bdff20bcb1acd1b6b3fd8",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:28:58Z",
         "updated_at": "2026-12-30T16:28:59Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.9.26/WeChatMac-4.1.9.26.dmg.sha256"
@@ -6314,7 +6314,7 @@
         "state": "uploaded",
         "size": 340,
         "digest": "sha256:790aa4c27efe68196e4b59e9326ac8c3e48d3cc5a6a3d570e87d3f2c3f38be9b",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:29:05Z",
         "updated_at": "2026-12-30T16:29:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.106/WeChatMac-4.1.8.106.dmg.sha256"
@@ -6393,7 +6393,7 @@
         "state": "uploaded",
         "size": 483358679,
         "digest": "sha256:f40488335cd64422b7a4e144595da0b33cbc64ea8809278871a98b2de5dfed67",
-        "download_count": 14,
+        "download_count": 15,
         "created_at": "2026-12-26T00:59:47Z",
         "updated_at": "2026-12-26T01:19:40Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.100/WeChatMac-4.1.8.100.dmg"
@@ -6429,7 +6429,7 @@
         "state": "uploaded",
         "size": 371,
         "digest": "sha256:ac8a73556655c8a5e9c4c2839b815c01859d9c743f4b4f58c5560887e7220518",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:29:33Z",
         "updated_at": "2026-12-30T16:29:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.100/WeChatMac-4.1.8.100.dmg.sha256"
@@ -6508,7 +6508,7 @@
         "state": "uploaded",
         "size": 482039372,
         "digest": "sha256:b74641ef30af5765486f079d83a9a68a3bbe3bf66a0a8caa7fa13b6cccbb7cc5",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T00:59:48Z",
         "updated_at": "2026-12-26T01:16:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.67/WeChatMac-4.1.8.67.dmg"
@@ -6544,7 +6544,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:d47c8e34f0fb8b0fd7463d4c03dde120e56e5e01657c353bb18ca5f309e30d05",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:29:43Z",
         "updated_at": "2026-12-30T16:29:44Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.67/WeChatMac-4.1.8.67.dmg.sha256"
@@ -6623,7 +6623,7 @@
         "state": "uploaded",
         "size": 481791859,
         "digest": "sha256:4305970f2263a8dd8207574e6536f952fe2a538cbc925525b144b5372e8cfda7",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:12:34Z",
         "updated_at": "2026-12-26T01:15:27Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.29/WeChatMac-4.1.8.29.dmg"
@@ -6659,7 +6659,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:8131efd5605a947098a9a05ae70a99faada645e212635a1d2c7668c0b6875120",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:29:44Z",
         "updated_at": "2026-12-30T16:29:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.29/WeChatMac-4.1.8.29.dmg.sha256"
@@ -6738,7 +6738,7 @@
         "state": "uploaded",
         "size": 481833247,
         "digest": "sha256:e555989d44c2908e7d2a6c62b538aee550d2d79040618612150e4c2bd95fc3a8",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-26T01:15:43Z",
         "updated_at": "2026-12-26T01:32:20Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.28/WeChatMac-4.1.8.28.dmg"
@@ -6774,7 +6774,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:acab8b3b77f968b563e9abc955eefed79e968f8347166538a3fe567fbf400009",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:30:18Z",
         "updated_at": "2026-12-30T16:30:19Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.8.28/WeChatMac-4.1.8.28.dmg.sha256"
@@ -6889,7 +6889,7 @@
         "state": "uploaded",
         "size": 339,
         "digest": "sha256:e7e2f6aa94b909a8d29fb4f534a442044d9d7b9072d3e8872166c55cc364d357",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:30:16Z",
         "updated_at": "2026-12-30T16:30:17Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.7.57/WeChatMac-4.1.7.57.dmg.sha256"
@@ -6968,7 +6968,7 @@
         "state": "uploaded",
         "size": 478637603,
         "digest": "sha256:b706fa8aea0176f8a26925ef06f9b8a6f0751cf71b521eec6e47d63a631432f3",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:49:18Z",
         "updated_at": "2026-12-25T12:54:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.7.33/WeChatMac-4.1.7.33.dmg"
@@ -7004,7 +7004,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:d28a59da66eb6854bccec108352751fc93b32b5d6ae2c1b0dfa59ebb21c1357d",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:30:24Z",
         "updated_at": "2026-12-30T16:30:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.7.33/WeChatMac-4.1.7.33.dmg.sha256"
@@ -7083,7 +7083,7 @@
         "state": "uploaded",
         "size": 478653318,
         "digest": "sha256:01b78c4d88c197316cf931304948face97ac2b4963532c6493a2c0e6e7a232ff",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:47:41Z",
         "updated_at": "2026-12-25T12:53:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.7.31/WeChatMac-4.1.7.31.dmg"
@@ -7119,7 +7119,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:ad23fb3c9ac768ab0162518426391b1a6495e9e421b057aa0ff906f658a249ea",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:31:03Z",
         "updated_at": "2026-12-30T16:31:03Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.7.31/WeChatMac-4.1.7.31.dmg.sha256"
@@ -7198,7 +7198,7 @@
         "state": "uploaded",
         "size": 478735647,
         "digest": "sha256:fd06c8909f3710509405b98552763c6816e33cff41e72c3caa645b857c52c181",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:41:45Z",
         "updated_at": "2026-12-25T12:50:32Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.7.30/WeChatMac-4.1.7.30.dmg"
@@ -7234,7 +7234,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:7eecbc4e8fa24cab4b601ac5db7cc2ff3b0c1b85484869cedb9553885ea93b01",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:31:02Z",
         "updated_at": "2026-12-30T16:31:02Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.7.30/WeChatMac-4.1.7.30.dmg.sha256"
@@ -7349,7 +7349,7 @@
         "state": "uploaded",
         "size": 339,
         "digest": "sha256:f547d9fb27fbe52c05b0e65296691c16bf1a82846b75d3d81920ae1f81797523",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:30:52Z",
         "updated_at": "2026-12-30T16:30:56Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.6.47/WeChatMac-4.1.6.47.dmg.sha256"
@@ -7428,7 +7428,7 @@
         "state": "uploaded",
         "size": 469701481,
         "digest": "sha256:459894bda30a7511e4452875c2d7a130c710e6b1a7bd07568a6ba4bb3a409bfb",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:40:48Z",
         "updated_at": "2026-12-25T12:49:12Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.6.12/WeChatMac-4.1.6.12.dmg"
@@ -7464,7 +7464,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:35653d006113f276a19a0e0408d18189afee7fc52eb928aacb75a07de3b1fd77",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:31:39Z",
         "updated_at": "2026-12-30T16:31:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.6.12/WeChatMac-4.1.6.12.dmg.sha256"
@@ -7543,7 +7543,7 @@
         "state": "uploaded",
         "size": 443367008,
         "digest": "sha256:862aba2f9d70d13a10ae60742eadc7adc31dc2b3e9548cbe78f30ff3df4945f8",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:39:57Z",
         "updated_at": "2026-12-25T12:47:34Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.26/WeChatMac-4.1.5.26.dmg"
@@ -7579,7 +7579,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:2c69d1d6c5b3dd55e1718e2bece049fc01c919331bd11fbc87b64e6ea3efd99e",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:31:52Z",
         "updated_at": "2026-12-30T16:31:52Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.26/WeChatMac-4.1.5.26.dmg.sha256"
@@ -7658,7 +7658,7 @@
         "state": "uploaded",
         "size": 443321507,
         "digest": "sha256:75e0d0788b085d9672bfff3cedb11e97613c3a28ac9bdcab6e4bfd71372644d7",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:32:31Z",
         "updated_at": "2026-12-25T12:40:43Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.25/WeChatMac-4.1.5.25.dmg"
@@ -7694,7 +7694,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:8f4cc7fa8eac59225f1ddc81cf57f9c6b8cb439aa08593bb0c90c810cb48a837",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:31:47Z",
         "updated_at": "2026-12-30T16:31:48Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.25/WeChatMac-4.1.5.25.dmg.sha256"
@@ -7773,7 +7773,7 @@
         "state": "uploaded",
         "size": 435127409,
         "digest": "sha256:788b713dcbe5cf1c2a5c6ec8c4dd34d5aa11fbd4aac95380ef2ef54a1f378d82",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:32:30Z",
         "updated_at": "2026-12-25T12:41:26Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.17/WeChatMac-4.1.5.17.dmg"
@@ -7809,7 +7809,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:3cfee5cbcf24b4590bd1ec6784f04c3853774ae535ef88926576a70d14e872d9",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:32:28Z",
         "updated_at": "2026-12-30T16:32:28Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.17/WeChatMac-4.1.5.17.dmg.sha256"
@@ -7888,7 +7888,7 @@
         "state": "uploaded",
         "size": 435296545,
         "digest": "sha256:28e1bead84380ff0e3eb221e82232d10f84592d66797e996fe39f4277bc41a57",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:32:29Z",
         "updated_at": "2026-12-25T12:41:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.15/WeChatMac-4.1.5.15.dmg"
@@ -7924,7 +7924,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:ccf519d99a4541544666067a906a691b8e8d12318bf511588831f1d5f99462e2",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:32:32Z",
         "updated_at": "2026-12-30T16:32:32Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.5.15/WeChatMac-4.1.5.15.dmg.sha256"
@@ -8039,7 +8039,7 @@
         "state": "uploaded",
         "size": 339,
         "digest": "sha256:85cc2280b160e554a422ab69ac0ea5a8df6f806a5d8cb799a05f6fbd4ea1e653",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:32:23Z",
         "updated_at": "2026-12-30T16:32:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.4.17/WeChatMac-4.1.4.17.dmg.sha256"
@@ -8154,7 +8154,7 @@
         "state": "uploaded",
         "size": 339,
         "digest": "sha256:45e9ded4d951e03a1d0f0660ec5e27610edc740b1f4334089728c14436078ccd",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:33:20Z",
         "updated_at": "2026-12-30T16:33:20Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.2.17/WeChatMac-4.1.2.17.dmg.sha256"
@@ -8233,7 +8233,7 @@
         "state": "uploaded",
         "size": 428617689,
         "digest": "sha256:68c22737db0439f10a5eb4584dc1eeebd87337d88ede12798cbbcaf43d102b05",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:15:11Z",
         "updated_at": "2026-12-25T12:20:31Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.2.16/WeChatMac-4.1.2.16.dmg"
@@ -8269,7 +8269,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:a5aad598d41c41177a9cc376014d1f3342bab2fb1c0120d3d8873eeb972fedd9",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:11Z",
         "updated_at": "2026-12-30T16:35:12Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.2.16/WeChatMac-4.1.2.16.dmg.sha256"
@@ -8314,7 +8314,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-10-16T12:00:00Z",
-    "updated_at": "2026-12-27T15:15:35Z",
+    "updated_at": "2026-12-30T16:45:46Z",
     "published_at": "2026-12-25T12:13:21Z",
     "assets": [
       {
@@ -8348,15 +8348,15 @@
         "state": "uploaded",
         "size": 423207305,
         "digest": "sha256:c9b8fa5a5a3d658ba57e8db93f3185b3e1a8b57f0424c312ec59b342e6fdd7e9",
-        "download_count": 4,
+        "download_count": 6,
         "created_at": "2026-12-25T12:13:25Z",
         "updated_at": "2026-12-25T12:16:38Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.1.18/WeChatMac-4.1.1.18.dmg"
       },
       {
-        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/940461554",
-        "id": 940461554,
-        "node_id": "RA_kwDOWg9AZs44Dk3y",
+        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/972845935",
+        "id": 972845935,
+        "node_id": "RA_kwDOWg9AZs45_HNv",
         "name": "WeChatMac-4.1.1.18.dmg.sha256",
         "label": "",
         "uploader": {
@@ -8380,19 +8380,19 @@
           "user_view_type": "public",
           "site_admin": false
         },
-        "content_type": "text/plain; charset=utf-8",
+        "content_type": "application/octet-stream",
         "state": "uploaded",
         "size": 368,
-        "digest": "sha256:328c3896dc8dbaff30db4bea7cd45391bb602faf597c55722a18600e22654851",
-        "download_count": 13,
-        "created_at": "2026-12-25T12:16:40Z",
-        "updated_at": "2026-12-25T12:16:40Z",
+        "digest": "sha256:09438846b5bc1494bb03f59750c784f5c053b30cc735b803bc6da2096b4cc192",
+        "download_count": 2,
+        "created_at": "2026-12-30T16:45:45Z",
+        "updated_at": "2026-12-30T16:45:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.1.18/WeChatMac-4.1.1.18.dmg.sha256"
       }
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/4.1.1.18",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/4.1.1.18",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 4.1.1.18\n- BuildVersion: 29756\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/4.1.1.18/WeChatMac-4.1.1.18.dmg\n- Md5: 29c1976209d76e945213b06e7e0838ad\n- Sha256: c9b8fa5a5a3d658ba57e8db93f3185b3e1a8b57f0424c312ec59b342e6fdd7e9\n- ContentLength: 423207305\n- LastModified: Thu, 24 Dec 2026 11:37:03 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 4.1.1.18\n- BuildVersion: 29756\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/4.1.1.18/WeChatMac-4.1.1.18.dmg\n- Md5: 29c1976209d76e945213b06e7e0838ad\n- Sha256: c9b8fa5a5a3d658ba57e8db93f3185b3e1a8b57f0424c312ec59b342e6fdd7e9\n- ContentLength: 423207305\n- LastModified: Fri, 25 Dec 2026 12:16:38 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/497289823",
@@ -8463,7 +8463,7 @@
         "state": "uploaded",
         "size": 423634374,
         "digest": "sha256:53042b538b9508a9c06171529e521f5d06c1c7247728d9fa7f5329e1b0920192",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:13:20Z",
         "updated_at": "2026-12-25T12:31:57Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.34/WeChatMac-4.1.0.34.dmg"
@@ -8499,7 +8499,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:2e06554dff8bc8440241e9e91980e5ee95317bb028c28f43189155aa4ba7cf67",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:33:34Z",
         "updated_at": "2026-12-30T16:33:35Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.34/WeChatMac-4.1.0.34.dmg.sha256"
@@ -8578,7 +8578,7 @@
         "state": "uploaded",
         "size": 423103580,
         "digest": "sha256:da29c158543d9443e01c6c68f66f7fb8e71443d89716eb525f749b681a78c8b2",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:09:11Z",
         "updated_at": "2026-12-25T12:13:07Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.32/WeChatMac-4.1.0.32.dmg"
@@ -8614,7 +8614,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:04d1903441263a6f9e5a6ce611e9ff6dcfc826c9ee8e39a8543383bfa9ec6357",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:33:37Z",
         "updated_at": "2026-12-30T16:33:37Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.32/WeChatMac-4.1.0.32.dmg.sha256"
@@ -8693,7 +8693,7 @@
         "state": "uploaded",
         "size": 423173924,
         "digest": "sha256:21760add763c03798a8eac443e1d4da16b391b079a150a49696e27f377dcb1af",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T12:08:50Z",
         "updated_at": "2026-12-25T12:13:12Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.29/WeChatMac-4.1.0.29.dmg"
@@ -8729,7 +8729,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:fe2be6f34df13bdf4f2336e8fa54feacc4203bc768006cc6a34b433eca16e1fe",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:33:53Z",
         "updated_at": "2026-12-30T16:33:53Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.29/WeChatMac-4.1.0.29.dmg.sha256"
@@ -8808,7 +8808,7 @@
         "state": "uploaded",
         "size": 423204396,
         "digest": "sha256:30910aa0cf8ee073c22cca1a678f72b13db44d93328775fc858c4050174ce294",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T11:55:30Z",
         "updated_at": "2026-12-25T12:09:05Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.21/WeChatMac-4.1.0.21.dmg"
@@ -8844,7 +8844,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:444b1e16fb616780dc923543da26afd51e3156fed4ef47a36ac4645fe0a34b33",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:33:53Z",
         "updated_at": "2026-12-30T16:33:53Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.21/WeChatMac-4.1.0.21.dmg.sha256"
@@ -8923,7 +8923,7 @@
         "state": "uploaded",
         "size": 423214636,
         "digest": "sha256:10029fb24077cd8e02d393150a8cb1cd6eb0b91c3c6f69d72329f2123c7c46fc",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T11:55:30Z",
         "updated_at": "2026-12-25T12:17:14Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.19/WeChatMac-4.1.0.19.dmg"
@@ -8959,7 +8959,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:b88090bbc31158da70a0645ad87288a2ccbe31c71f49e354e64fbbc39d4311d5",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:34:10Z",
         "updated_at": "2026-12-30T16:34:11Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.19/WeChatMac-4.1.0.19.dmg.sha256"
@@ -9038,7 +9038,7 @@
         "state": "uploaded",
         "size": 423238588,
         "digest": "sha256:4974e69589b0c1d6a79af2d1403bf67aec0fb5010577a083dad92abe531e915f",
-        "download_count": 5,
+        "download_count": 6,
         "created_at": "2026-12-25T11:55:30Z",
         "updated_at": "2026-12-25T12:08:44Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.18/WeChatMac-4.1.0.18.dmg"
@@ -9074,7 +9074,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:47a97c78d623be6dea1a3c05e1d1aa173eea6706fd78ac981d4df2ad3334e5c2",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:34:12Z",
         "updated_at": "2026-12-30T16:34:12Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.18/WeChatMac-4.1.0.18.dmg.sha256"
@@ -9153,7 +9153,7 @@
         "state": "uploaded",
         "size": 423183700,
         "digest": "sha256:2a230bad6f5493a24eae8b1d9dc71ff54f697f9359e902aeae0494b88618a51b",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T11:55:29Z",
         "updated_at": "2026-12-25T12:14:38Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.15/WeChatMac-4.1.0.15.dmg"
@@ -9189,7 +9189,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:97831dbaf0dc8e6ff2957816071c7513e0f90a841c357ed06c24db6ef9f910ea",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:34:29Z",
         "updated_at": "2026-12-30T16:34:29Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.1.0.15/WeChatMac-4.1.0.15.dmg.sha256"
@@ -9268,7 +9268,7 @@
         "state": "uploaded",
         "size": 390008752,
         "digest": "sha256:bdd79450975b2314fcb57e57a3d408cdb593c118ed497c2b368226330b79c646",
-        "download_count": 6,
+        "download_count": 7,
         "created_at": "2026-12-25T11:49:30Z",
         "updated_at": "2026-12-25T11:51:44Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.25/WeChatMac-4.0.6.25.dmg"
@@ -9304,7 +9304,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:5489336155d8259424c05c00118e470e021bfb8e7d9f679cb7478a12aa2043c5",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:34:55Z",
         "updated_at": "2026-12-30T16:34:56Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.25/WeChatMac-4.0.6.25.dmg.sha256"
@@ -9383,7 +9383,7 @@
         "state": "uploaded",
         "size": 389873828,
         "digest": "sha256:1e5a06fbe0c6cecc4cec2d006cde0f5e493315d8548410dc1f956af9b4d4b841",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-25T11:41:31Z",
         "updated_at": "2026-12-25T11:54:02Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.19/WeChatMac-4.0.6.19.dmg"
@@ -9419,7 +9419,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:eb74289113f7b0fc59b887ff74d87e471b9b3d99d3c49fe9f376e16403a69f5a",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:34:49Z",
         "updated_at": "2026-12-30T16:34:49Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.19/WeChatMac-4.0.6.19.dmg.sha256"
@@ -9498,7 +9498,7 @@
         "state": "uploaded",
         "size": 391652117,
         "digest": "sha256:ef9b2f2ec80a8b986fec46398177cf6e624a224b4a76a81293768e927d01d6de",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:38:58Z",
         "updated_at": "2026-12-25T11:41:18Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.18/WeChatMac-4.0.6.18.dmg"
@@ -9534,7 +9534,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:28ec6470fee376ad2b65fd8fa6ebe4add2aeebdc6c1241a7cf73a30fca0f2630",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:07Z",
         "updated_at": "2026-12-30T16:35:07Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.18/WeChatMac-4.0.6.18.dmg.sha256"
@@ -9613,7 +9613,7 @@
         "state": "uploaded",
         "size": 391551288,
         "digest": "sha256:16fe54619e7e59f1efb3e577ca22d2422b63fbedd653ed0626c9c8765c01f931",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:36:43Z",
         "updated_at": "2026-12-25T11:38:53Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.17/WeChatMac-4.0.6.17.dmg"
@@ -9649,7 +9649,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:e1e9ade25ca66176842e3f8669ac9a8b571434ab80761c60c27e94cf6acd5616",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:13Z",
         "updated_at": "2026-12-30T16:35:13Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.6.17/WeChatMac-4.0.6.17.dmg.sha256"
@@ -9728,7 +9728,7 @@
         "state": "uploaded",
         "size": 391358857,
         "digest": "sha256:1a37b517daddca4c53a98209e0f7eadf3a541f7b7718a20afd02f992dd6a0957",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:28:59Z",
         "updated_at": "2026-12-25T11:42:15Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.27/WeChatMac-4.0.5.27.dmg"
@@ -9764,7 +9764,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:b0f51cd60d33157f541fd6118e9ff824f65836f9c0d71c931139253f2105176b",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:23Z",
         "updated_at": "2026-12-30T16:35:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.27/WeChatMac-4.0.5.27.dmg.sha256"
@@ -9843,7 +9843,7 @@
         "state": "uploaded",
         "size": 391363677,
         "digest": "sha256:0f36a1ebf0dc06ec7e8dd3925701db5c0983d9788df5333ef5350992cd7b1664",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:29:00Z",
         "updated_at": "2026-12-25T11:36:38Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.25/WeChatMac-4.0.5.25.dmg"
@@ -9879,7 +9879,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:529dfa3921aa90d288bf67e2662ff048e495082d23769bcb37619a71409694a0",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:32Z",
         "updated_at": "2026-12-30T16:35:32Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.25/WeChatMac-4.0.5.25.dmg.sha256"
@@ -9958,7 +9958,7 @@
         "state": "uploaded",
         "size": 391362017,
         "digest": "sha256:89e8b10606216798d4dd358257b057285062749d5b6da6d70474e4ae935c1832",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:28:04Z",
         "updated_at": "2026-12-25T11:42:12Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.24/WeChatMac-4.0.5.24.dmg"
@@ -9994,7 +9994,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:d2182a51284cd5149aebbadffc95c35050e6f86f911bba316e371ded692a7453",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:30Z",
         "updated_at": "2026-12-30T16:35:31Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.24/WeChatMac-4.0.5.24.dmg.sha256"
@@ -10073,7 +10073,7 @@
         "state": "uploaded",
         "size": 391114849,
         "digest": "sha256:8b6466e293ceb2b894ff24a66e5bbf93ad3e3749cde7d2d71d87fe2b254b201b",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:22:53Z",
         "updated_at": "2026-12-25T11:28:45Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.19/WeChatMac-4.0.5.19.dmg"
@@ -10109,7 +10109,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:811d08d30967f94f95e05f9a141b997cc30bbf7c060deb0c73ce313bdc1bc7af",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:45Z",
         "updated_at": "2026-12-30T16:35:45Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.19/WeChatMac-4.0.5.19.dmg.sha256"
@@ -10188,7 +10188,7 @@
         "state": "uploaded",
         "size": 391104585,
         "digest": "sha256:41bf1084b115ccb9df98c3bfc6fd7234659fbaf1fe947238ed2fc2880cf97af9",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:22:53Z",
         "updated_at": "2026-12-25T11:27:51Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.18/WeChatMac-4.0.5.18.dmg"
@@ -10224,7 +10224,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:eaabb8953e0b57f35ca652cdcc273de243fbf1c9de6588e5e83d77e1fab0320d",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:49Z",
         "updated_at": "2026-12-30T16:35:49Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.18/WeChatMac-4.0.5.18.dmg.sha256"
@@ -10303,7 +10303,7 @@
         "state": "uploaded",
         "size": 391125597,
         "digest": "sha256:2e8de407821a39609ef5537c2902a306deeeeb0c63d1b3b16e5e9ca6582fdbf5",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:22:52Z",
         "updated_at": "2026-12-25T11:28:45Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.17/WeChatMac-4.0.5.17.dmg"
@@ -10339,7 +10339,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:1182695074ec3a7e5e2e0a8234fe3c013c5d38473045e61b1280521c82206030",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:35:51Z",
         "updated_at": "2026-12-30T16:35:52Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.17/WeChatMac-4.0.5.17.dmg.sha256"
@@ -10418,7 +10418,7 @@
         "state": "uploaded",
         "size": 390986029,
         "digest": "sha256:00e038406be95d8bfd026f1edbfa40834f647133620548f437d8fcf9d8882777",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:19:52Z",
         "updated_at": "2026-12-25T11:22:01Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.15/WeChatMac-4.0.5.15.dmg"
@@ -10454,7 +10454,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:f100e568e6a6777f7ed747ee029282cad54eb5bbdac2b6f8cb19060fefad4e38",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:05Z",
         "updated_at": "2026-12-30T16:36:05Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.15/WeChatMac-4.0.5.15.dmg.sha256"
@@ -10533,7 +10533,7 @@
         "state": "uploaded",
         "size": 390966173,
         "digest": "sha256:883fdd2a9837d73e7279523a0473479ebac729451bc23627b79db75192160e29",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:10:16Z",
         "updated_at": "2026-12-25T11:19:45Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.13/WeChatMac-4.0.5.13.dmg"
@@ -10569,7 +10569,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:141927605be5e5e54820bdbfbec49ce3aae320cdd239ef9c43a6ecc377663a79",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:06Z",
         "updated_at": "2026-12-30T16:36:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.5.13/WeChatMac-4.0.5.13.dmg.sha256"
@@ -10648,7 +10648,7 @@
         "state": "uploaded",
         "size": 395476881,
         "digest": "sha256:7481325d2a9a92482fee4a8e227838f2a3443d7ad8fa0140b3821a0e57c0e2f5",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:09:35Z",
         "updated_at": "2026-12-25T11:20:54Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.93/WeChatMac-4.0.3.93.dmg"
@@ -10684,7 +10684,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:20dc11d0538d33a6f1a76048c19e4b43759285193f61a65f1f9dcd6ee8a972f1",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:08Z",
         "updated_at": "2026-12-30T16:36:08Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.93/WeChatMac-4.0.3.93.dmg.sha256"
@@ -10763,7 +10763,7 @@
         "state": "uploaded",
         "size": 395476097,
         "digest": "sha256:80fe7b6931446e5e3f295da08fcf58631be7237128fe6f9aede4bf4073d5e0b8",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:08:57Z",
         "updated_at": "2026-12-25T11:19:58Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.90/WeChatMac-4.0.3.90.dmg"
@@ -10799,7 +10799,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:095a86741d0ea02ecd23eebcc9c214d83380ecc306a6091f73884761c1a8a88d",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:26Z",
         "updated_at": "2026-12-30T16:36:26Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.90/WeChatMac-4.0.3.90.dmg.sha256"
@@ -10878,7 +10878,7 @@
         "state": "uploaded",
         "size": 395414909,
         "digest": "sha256:a765195ba7823bd7e7860252d2e8345e4bb08d835fd1d0d9e34c08252f1d52c3",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:04:22Z",
         "updated_at": "2026-12-25T11:10:01Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.88/WeChatMac-4.0.3.88.dmg"
@@ -10914,7 +10914,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:3f0cd6b8cee21bde5af5a06dae679e45ebefcb7b8e7eb6fb67f10ea2feef27a8",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:28Z",
         "updated_at": "2026-12-30T16:36:28Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.88/WeChatMac-4.0.3.88.dmg.sha256"
@@ -10993,7 +10993,7 @@
         "state": "uploaded",
         "size": 395104137,
         "digest": "sha256:a17c8888cbb5ba39f0309d46b18af0fe746f05e99fe550b58bcb458be96ebc39",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:04:09Z",
         "updated_at": "2026-12-25T11:09:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.87/WeChatMac-4.0.3.87.dmg"
@@ -11029,7 +11029,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:c78c74b9ae10e5e10a0fe3380dd8e9af7ef9b01deb9f72665cdf3fed6ea982d1",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:29Z",
         "updated_at": "2026-12-30T16:36:29Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.87/WeChatMac-4.0.3.87.dmg.sha256"
@@ -11108,7 +11108,7 @@
         "state": "uploaded",
         "size": 395543885,
         "digest": "sha256:eaddd40e7f830801747f6a70d1fb52a4b028b1964de6935e21b5998b00165a88",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T11:03:27Z",
         "updated_at": "2026-12-25T11:08:43Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.80/WeChatMac-4.0.3.80.dmg"
@@ -11144,7 +11144,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:fed3fb92d3d9393d9acf76bc15ff6e93aec8af240444be2526225792a13e66a8",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:47Z",
         "updated_at": "2026-12-30T16:36:48Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/4.0.3.80/WeChatMac-4.0.3.80.dmg.sha256"
@@ -11259,7 +11259,7 @@
         "state": "uploaded",
         "size": 341,
         "digest": "sha256:c026d2daa8f1c935cc7769f5cf9aa84a567d66dc66477ee83adc7b88b625f6a0",
-        "download_count": 0,
+        "download_count": 3,
         "created_at": "2026-12-30T16:36:44Z",
         "updated_at": "2026-12-30T16:36:44Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.10.17/WeChatMac-3.8.10.17.dmg.sha256"
@@ -11338,7 +11338,7 @@
         "state": "uploaded",
         "size": 368889490,
         "digest": "sha256:1a144882afe99c53b74ecdd0fed8dd36b12a1784a36326ab8dd48616538452f5",
-        "download_count": 6,
+        "download_count": 8,
         "created_at": "2026-12-25T10:58:24Z",
         "updated_at": "2026-12-25T11:03:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.9.17/WeChatMac-3.8.9.17.dmg"
@@ -11374,7 +11374,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:ccdc18690437578658071f4ba5a18b554c5b123841a59394e591a669aa3e1585",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:36:52Z",
         "updated_at": "2026-12-30T16:36:52Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.9.17/WeChatMac-3.8.9.17.dmg.sha256"
@@ -11453,7 +11453,7 @@
         "state": "uploaded",
         "size": 368802657,
         "digest": "sha256:62419473d0add92ce32506a82be5ff4c14e5fbd0af81f7c7ff7a09f15840fbe9",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:58:22Z",
         "updated_at": "2026-12-25T11:04:16Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.19/WeChatMac-3.8.8.19.dmg"
@@ -11489,7 +11489,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:ddbfff216138b0d0b8306ec36985de2ad68f4af3ee10a4b33d755b67ca515052",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:02Z",
         "updated_at": "2026-12-30T16:37:03Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.19/WeChatMac-3.8.8.19.dmg.sha256"
@@ -11534,7 +11534,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-09-18T12:00:00Z",
-    "updated_at": "2026-12-27T15:16:47Z",
+    "updated_at": "2026-12-30T16:45:41Z",
     "published_at": "2026-12-25T10:47:20Z",
     "assets": [
       {
@@ -11568,15 +11568,15 @@
         "state": "uploaded",
         "size": 368769513,
         "digest": "sha256:db14a330018828c13bcc1fd23dca179f4d2a460fa2c9f6bdc111b9b015e498dc",
-        "download_count": 4,
+        "download_count": 6,
         "created_at": "2026-12-25T10:47:20Z",
         "updated_at": "2026-12-25T10:49:14Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.18/WeChatMac-3.8.8.18.dmg"
       },
       {
-        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/940086448",
-        "id": 940086448,
-        "node_id": "RA_kwDOWg9AZs44CJSw",
+        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/972845459",
+        "id": 972845459,
+        "node_id": "RA_kwDOWg9AZs45_HGT",
         "name": "WeChatMac-3.8.8.18.dmg.sha256",
         "label": "",
         "uploader": {
@@ -11600,19 +11600,19 @@
           "user_view_type": "public",
           "site_admin": false
         },
-        "content_type": "text/plain; charset=utf-8",
+        "content_type": "application/octet-stream",
         "state": "uploaded",
         "size": 368,
-        "digest": "sha256:484b5ef1382f67d58eca5daaca2ba4e54b40a86b726aaa7342c9e6f569d9b081",
-        "download_count": 13,
-        "created_at": "2026-12-25T10:49:17Z",
-        "updated_at": "2026-12-25T10:49:18Z",
+        "digest": "sha256:dcbca091ab3764df69094b53e52efc63babd9e4bfa3d7b0d16e2433db84ff4d5",
+        "download_count": 2,
+        "created_at": "2026-12-30T16:45:39Z",
+        "updated_at": "2026-12-30T16:45:41Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.18/WeChatMac-3.8.8.18.dmg.sha256"
       }
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/3.8.8.18",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/3.8.8.18",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 3.8.8.18\n- BuildVersion: 28486\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.18/WeChatMac-3.8.8.18.dmg\n- Md5: c4702f63801ade0cdfdc984448573ee3\n- Sha256: db14a330018828c13bcc1fd23dca179f4d2a460fa2c9f6bdc111b9b015e498dc\n- ContentLength: 368769513\n- LastModified: Thu, 24 Dec 2026 10:10:59 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 3.8.8.18\n- BuildVersion: 28486\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.18/WeChatMac-3.8.8.18.dmg\n- Md5: c4702f63801ade0cdfdc984448573ee3\n- Sha256: db14a330018828c13bcc1fd23dca179f4d2a460fa2c9f6bdc111b9b015e498dc\n- ContentLength: 368769513\n- LastModified: Fri, 25 Dec 2026 10:49:14 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/497219952",
@@ -11683,7 +11683,7 @@
         "state": "uploaded",
         "size": 368720504,
         "digest": "sha256:7febd3b81d807be0beeb8ecb94cefb7240ecd38621a90e7277d1f275d4ec8780",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:45:08Z",
         "updated_at": "2026-12-25T10:47:13Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.17/WeChatMac-3.8.8.17.dmg"
@@ -11719,7 +11719,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:3267a88f4fa512d792e0a1cf6864661d4bcefd6b6da132a5751415c70cfa523f",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:10Z",
         "updated_at": "2026-12-30T16:37:11Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.8.17/WeChatMac-3.8.8.17.dmg.sha256"
@@ -11798,7 +11798,7 @@
         "state": "uploaded",
         "size": 368601675,
         "digest": "sha256:8920b3fa8a59babaa8de8200eb05a6577a31a2b96fab4a419ad63dd1b6f4f571",
-        "download_count": 4,
+        "download_count": 6,
         "created_at": "2026-12-25T10:42:58Z",
         "updated_at": "2026-12-25T10:45:00Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.7.18/WeChatMac-3.8.7.18.dmg"
@@ -11834,7 +11834,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:0157e41321117c4b5740a536b9f2b0bd3a22d66b9392e04baed5d846b32e134e",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:20Z",
         "updated_at": "2026-12-30T16:37:20Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.7.18/WeChatMac-3.8.7.18.dmg.sha256"
@@ -11913,7 +11913,7 @@
         "state": "uploaded",
         "size": 368603048,
         "digest": "sha256:9f315f006de89f3a0e4cdb24a440cc036b318f27f6b9085af67fa40b229ff888",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:33:38Z",
         "updated_at": "2026-12-25T10:35:30Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.7.17/WeChatMac-3.8.7.17.dmg"
@@ -11949,7 +11949,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:f35d25c502fb37d158b3c33d3f64982c3130576cfe8d9e059edb07f62b11d954",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:24Z",
         "updated_at": "2026-12-30T16:37:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.7.17/WeChatMac-3.8.7.17.dmg.sha256"
@@ -12028,7 +12028,7 @@
         "state": "uploaded",
         "size": 368309600,
         "digest": "sha256:d698ecf636490cc8a57a545aae58fa6bcba51178f3db434f1b2867aabc235c04",
-        "download_count": 3,
+        "download_count": 7,
         "created_at": "2026-12-25T10:31:30Z",
         "updated_at": "2026-12-25T10:33:32Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.6.18/WeChatMac-3.8.6.18.dmg"
@@ -12064,7 +12064,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:58faeba1908df69bb19a06934b6bb3b0805d3d357e8045d717974ad9092ba29e",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:28Z",
         "updated_at": "2026-12-30T16:37:29Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.6.18/WeChatMac-3.8.6.18.dmg.sha256"
@@ -12143,7 +12143,7 @@
         "state": "uploaded",
         "size": 368309693,
         "digest": "sha256:899de1078d00415c1830f5b8bf1e5ff500a0c3b92c0b3efc708e85a278f5fe2c",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:29:20Z",
         "updated_at": "2026-12-25T10:31:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.6.17/WeChatMac-3.8.6.17.dmg"
@@ -12179,7 +12179,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:32fc95573086f47c05d4ac38acc3af6522a583014c4cd09c5d2bbff237205e36",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:39Z",
         "updated_at": "2026-12-30T16:37:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.6.17/WeChatMac-3.8.6.17.dmg.sha256"
@@ -12258,7 +12258,7 @@
         "state": "uploaded",
         "size": 358205210,
         "digest": "sha256:ab71e99b8c1329dacd086b0212487618be65ec3d9c2528963a7e6bba74a81f7d",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:27:28Z",
         "updated_at": "2026-12-25T10:29:15Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.5.18/WeChatMac-3.8.5.18.dmg"
@@ -12294,7 +12294,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:7b60496ca4f3635034793a2b81f28ffe7b5d4948c1303431c27373da73cb4d36",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:41Z",
         "updated_at": "2026-12-30T16:37:42Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.5.18/WeChatMac-3.8.5.18.dmg.sha256"
@@ -12373,7 +12373,7 @@
         "state": "uploaded",
         "size": 358204932,
         "digest": "sha256:ce9d00d7cfb5d94ccabb593882ce8e23f0e431440e4273d73a579ed709946755",
-        "download_count": 4,
+        "download_count": 6,
         "created_at": "2026-12-25T10:25:20Z",
         "updated_at": "2026-12-25T10:27:23Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.5.17/WeChatMac-3.8.5.17.dmg"
@@ -12409,7 +12409,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:f1af8cc6f711342a1b106dd9954096ac4fc5c58ffa84b6bc1a23ad667d417263",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:46Z",
         "updated_at": "2026-12-30T16:37:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.5.17/WeChatMac-3.8.5.17.dmg.sha256"
@@ -12488,7 +12488,7 @@
         "state": "uploaded",
         "size": 364902178,
         "digest": "sha256:d3a322806f30eb5ee966efc0dd052c80be232fd232e29c5b0b0005d8dc82b692",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:23:27Z",
         "updated_at": "2026-12-25T10:25:14Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.20/WeChatMac-3.8.4.20.dmg"
@@ -12524,7 +12524,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:c61df97e56c2f20327ff777031871ff6c7c2afe3ef7af77281b8be4df87065c7",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:37:56Z",
         "updated_at": "2026-12-30T16:37:56Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.20/WeChatMac-3.8.4.20.dmg.sha256"
@@ -12603,7 +12603,7 @@
         "state": "uploaded",
         "size": 364901991,
         "digest": "sha256:a9dcb2fdf5db9323aa7d410721e44d32b31b46a32bbb721f4508f0a2c0f02a9c",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:21:10Z",
         "updated_at": "2026-12-25T10:23:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.19/WeChatMac-3.8.4.19.dmg"
@@ -12639,7 +12639,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:a2c4c814f8188807f2805ebfb1b5ab8c54f6bea44f943b2e19a726c74171bb85",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:38:06Z",
         "updated_at": "2026-12-30T16:38:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.19/WeChatMac-3.8.4.19.dmg.sha256"
@@ -12718,7 +12718,7 @@
         "state": "uploaded",
         "size": 364902501,
         "digest": "sha256:70ea960274d29aa88c922054a4f7ac2cba9ce13bd8b5544054bb1e4c3cab8853",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:19:00Z",
         "updated_at": "2026-12-25T10:21:05Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.18/WeChatMac-3.8.4.18.dmg"
@@ -12754,7 +12754,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:5ed884d617b2ad55701cb4b26f29fd83f03c33ab63ce88b5b7f501e78f17cb68",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:38:05Z",
         "updated_at": "2026-12-30T16:38:05Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.18/WeChatMac-3.8.4.18.dmg.sha256"
@@ -12833,7 +12833,7 @@
         "state": "uploaded",
         "size": 364903106,
         "digest": "sha256:b0b8f04fc75fa9f399ccb23f2f20524150eafa80b2d0cb56856dc9e37ea370e5",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:17:03Z",
         "updated_at": "2026-12-25T10:18:55Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.17/WeChatMac-3.8.4.17.dmg"
@@ -12869,7 +12869,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:4120298b347d0b8a12d44676d418df35ae0f95c6d098604feba98b0c4251ca45",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:38:38Z",
         "updated_at": "2026-12-30T16:38:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.4.17/WeChatMac-3.8.4.17.dmg.sha256"
@@ -12984,7 +12984,7 @@
         "state": "uploaded",
         "size": 325,
         "digest": "sha256:d39cecd8b1bc80ac25741e35dbfafb77ceb2f0b401ad8a17585ee6ae26a38ffc",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:38:34Z",
         "updated_at": "2026-12-30T16:38:35Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.21/WeChatMac-3.8.2.21.dmg.sha256"
@@ -13063,7 +13063,7 @@
         "state": "uploaded",
         "size": 352521432,
         "digest": "sha256:88ded0e7c864a4949d91ab3c5bba8eea99709e0aa4aa0ab7f2e0aae6f10a4fa1",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:10:39Z",
         "updated_at": "2026-12-25T10:12:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.20/WeChatMac-3.8.2.20.dmg"
@@ -13099,7 +13099,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:468597dfe05122a3d7f2e6bd09a6ea67fa7af9ffa5db6f4aa610a06feb0ca86b",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:38:47Z",
         "updated_at": "2026-12-30T16:38:47Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.20/WeChatMac-3.8.2.20.dmg.sha256"
@@ -13178,7 +13178,7 @@
         "state": "uploaded",
         "size": 352472739,
         "digest": "sha256:c93f9b9c661311d452510f063f6259ace4378973d00de9862e8c593609c39368",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:08:42Z",
         "updated_at": "2026-12-25T10:10:34Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.19/WeChatMac-3.8.2.19.dmg"
@@ -13214,7 +13214,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:219258e5bc194170b73c52da8758d96d9e7b60d36d159b9b2f70495c19464dc1",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:39:15Z",
         "updated_at": "2026-12-30T16:39:16Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.19/WeChatMac-3.8.2.19.dmg.sha256"
@@ -13293,7 +13293,7 @@
         "state": "uploaded",
         "size": 352473554,
         "digest": "sha256:4329b8f706b22a5dec912b95b92c1dd823dac1b34e9eb3995100e4bc4f7c3997",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:06:50Z",
         "updated_at": "2026-12-25T10:08:37Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.18/WeChatMac-3.8.2.18.dmg"
@@ -13329,7 +13329,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:f8eabc5ece6be8e09f0708edbdd9688045531f7586de5e0747b382a216e5f167",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:39:19Z",
         "updated_at": "2026-12-30T16:39:21Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.18/WeChatMac-3.8.2.18.dmg.sha256"
@@ -13408,7 +13408,7 @@
         "state": "uploaded",
         "size": 352499144,
         "digest": "sha256:a75f56339324b481943ee598eeeb1c5c81b7e6677aa842d8f6e3dcf4fd09ed76",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:04:45Z",
         "updated_at": "2026-12-25T10:06:45Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.17/WeChatMac-3.8.2.17.dmg"
@@ -13444,7 +13444,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:1810a67c01e3cea35770b193e762013aadf584651b4d600ffb4be1cb4b0b4caf",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:39:41Z",
         "updated_at": "2026-12-30T16:39:41Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.2.17/WeChatMac-3.8.2.17.dmg.sha256"
@@ -13523,7 +13523,7 @@
         "state": "uploaded",
         "size": 348781327,
         "digest": "sha256:a4bc04b101a1dd5b326544dc0c8fb5fdd2e5117bd06b0dba79a37bc40930d127",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:02:25Z",
         "updated_at": "2026-12-25T10:04:40Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.1.17/WeChatMac-3.8.1.17.dmg"
@@ -13559,7 +13559,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:478e432780c9071eb910db5ad4171e54db3b88a24ef8fa7284a2cce757b173db",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:39:54Z",
         "updated_at": "2026-12-30T16:39:55Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.1.17/WeChatMac-3.8.1.17.dmg.sha256"
@@ -13638,7 +13638,7 @@
         "state": "uploaded",
         "size": 347197647,
         "digest": "sha256:19f9efe6628e9c9743bd46ac3f2dd70eed2c88d4058dd286538382cdc594e5da",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T10:00:12Z",
         "updated_at": "2026-12-25T10:02:19Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.0.18/WeChatMac-3.8.0.18.dmg"
@@ -13674,7 +13674,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:bcba3f6eff6fc00d3bf0f4374c1d112018dd389f6c4d6daacacfba234d5c798f",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:40:04Z",
         "updated_at": "2026-12-30T16:40:04Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.0.18/WeChatMac-3.8.0.18.dmg.sha256"
@@ -13753,7 +13753,7 @@
         "state": "uploaded",
         "size": 347171908,
         "digest": "sha256:bb3ffe006bc2cb35e4d940ef35b5cf719104e04e49c919bb7c5488622354b7fd",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:58:20Z",
         "updated_at": "2026-12-25T10:00:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.0.17/WeChatMac-3.8.0.17.dmg"
@@ -13789,7 +13789,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:cc1ce4d71eefc06430295e8a49d5268c21cbef91c1c03aecd6a8c1af0f5141ee",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:40:19Z",
         "updated_at": "2026-12-30T16:40:19Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.8.0.17/WeChatMac-3.8.0.17.dmg.sha256"
@@ -13868,7 +13868,7 @@
         "state": "uploaded",
         "size": 359390060,
         "digest": "sha256:49ab7ca78598b2ae97ccb1b3349bbe1d2cea059f111788e6af4d81fa096022ce",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:52:44Z",
         "updated_at": "2026-12-25T09:54:43Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.1.20/WeChatMac-3.7.1.20.dmg"
@@ -13904,7 +13904,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:d8d22a8192d542e34fc78201d10e34142659383afdf26325193c9db38dce8c61",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:40:51Z",
         "updated_at": "2026-12-30T16:40:52Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.1.20/WeChatMac-3.7.1.20.dmg.sha256"
@@ -13983,7 +13983,7 @@
         "state": "uploaded",
         "size": 360803959,
         "digest": "sha256:dfc6fe9caba3b7c7354a76ea5ee4e7ef3711edbe061061943a4a200ac30dd366",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:50:28Z",
         "updated_at": "2026-12-25T09:52:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.1.19/WeChatMac-3.7.1.19.dmg"
@@ -14019,7 +14019,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:846f38e78612e483958bddc6907da099f2c5c2319f113297c183ed3d02491747",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:40:48Z",
         "updated_at": "2026-12-30T16:40:48Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.1.19/WeChatMac-3.7.1.19.dmg.sha256"
@@ -14098,7 +14098,7 @@
         "state": "uploaded",
         "size": 360833444,
         "digest": "sha256:0f10f948f407ecd8b85138c0cff0c8dc32940b401e13d2f6d1c0c98c5fe188b8",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:48:08Z",
         "updated_at": "2026-12-25T09:50:23Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.1.18/WeChatMac-3.7.1.18.dmg"
@@ -14134,7 +14134,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:b4e80f082b53b9a31c40419d3f5781f264a55296db3226fcaa5031d4837334ec",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:41:06Z",
         "updated_at": "2026-12-30T16:41:06Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.1.18/WeChatMac-3.7.1.18.dmg.sha256"
@@ -14213,7 +14213,7 @@
         "state": "uploaded",
         "size": 199757910,
         "digest": "sha256:1c4170ea40036de3c28cc479f21a96d6143e33dff76343db18d6111c4865e099",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:14:33Z",
         "updated_at": "2026-12-25T09:15:35Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.0.17/WeChatMac-3.7.0.17.dmg"
@@ -14249,7 +14249,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:80ed1d053bf695fb2eaaf5e1783404ab70211b1a2ca4ba533eb363a5adee6303",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:41:37Z",
         "updated_at": "2026-12-30T16:41:38Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.7.0.17/WeChatMac-3.7.0.17.dmg.sha256"
@@ -14328,7 +14328,7 @@
         "state": "uploaded",
         "size": 172042473,
         "digest": "sha256:0fc509c084470121cf023fd27a94e0cf4d57c5a73c1f25dd301551c5af158c1d",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:13:26Z",
         "updated_at": "2026-12-25T09:14:28Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.2.17/WeChatMac-3.6.2.17.dmg"
@@ -14364,7 +14364,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:d8d517a9196be5abe30eaffa0f3abf505841602b37679b0834d3a993b97dee4a",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:41:30Z",
         "updated_at": "2026-12-30T16:41:30Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.2.17/WeChatMac-3.6.2.17.dmg.sha256"
@@ -14443,7 +14443,7 @@
         "state": "uploaded",
         "size": 171667194,
         "digest": "sha256:67b572e03af0e8324b9a6e6df37ba19fc740f00869b03b089f83205cab30ecd1",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:12:28Z",
         "updated_at": "2026-12-25T09:13:22Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.1.17/WeChatMac-3.6.1.17.dmg"
@@ -14479,7 +14479,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:8d1c8d7232cb8acaf2e408af1a3ffd33b9e95db14044470772f39afb9f90e31e",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:42:23Z",
         "updated_at": "2026-12-30T16:42:24Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.1.17/WeChatMac-3.6.1.17.dmg.sha256"
@@ -14524,7 +14524,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-08-23T12:00:00Z",
-    "updated_at": "2026-12-27T15:17:52Z",
+    "updated_at": "2026-12-30T16:45:46Z",
     "published_at": "2026-12-25T09:11:20Z",
     "assets": [
       {
@@ -14558,15 +14558,15 @@
         "state": "uploaded",
         "size": 171631537,
         "digest": "sha256:15e61ab93e7d5807e97c04cc2455644cb75a59f9cfbf29407c69ebbeb5559ee8",
-        "download_count": 3,
+        "download_count": 6,
         "created_at": "2026-12-25T09:11:20Z",
         "updated_at": "2026-12-25T09:12:23Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.18/WeChatMac-3.6.0.18.dmg"
       },
       {
-        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/939667068",
-        "id": 939667068,
-        "node_id": "RA_kwDOWg9AZs44Ai58",
+        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/972845917",
+        "id": 972845917,
+        "node_id": "RA_kwDOWg9AZs45_HNd",
         "name": "WeChatMac-3.6.0.18.dmg.sha256",
         "label": "",
         "uploader": {
@@ -14590,19 +14590,19 @@
           "user_view_type": "public",
           "site_admin": false
         },
-        "content_type": "text/plain; charset=utf-8",
+        "content_type": "application/octet-stream",
         "state": "uploaded",
         "size": 368,
-        "digest": "sha256:3e19763b831ef2399df4d55d979000c1565b64a156310edbf68108843d880121",
-        "download_count": 12,
-        "created_at": "2026-12-25T09:12:24Z",
-        "updated_at": "2026-12-25T09:12:24Z",
+        "digest": "sha256:54bf68b3d9806e56c7ab58a79e38a6ae8c533b51d756b3ba2a329b0e41228b72",
+        "download_count": 2,
+        "created_at": "2026-12-30T16:45:45Z",
+        "updated_at": "2026-12-30T16:45:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.18/WeChatMac-3.6.0.18.dmg.sha256"
       }
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/3.6.0.18",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/3.6.0.18",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 3.6.0.18\n- BuildVersion: 24191\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.18/WeChatMac-3.6.0.18.dmg\n- Md5: 8dbed79e7a17cbb6860199f5843e38c0\n- Sha256: 15e61ab93e7d5807e97c04cc2455644cb75a59f9cfbf29407c69ebbeb5559ee8\n- ContentLength: 171631537\n- LastModified: Thu, 24 Dec 2026 09:53:32 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 3.6.0.18\n- BuildVersion: 24191\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.18/WeChatMac-3.6.0.18.dmg\n- Md5: 8dbed79e7a17cbb6860199f5843e38c0\n- Sha256: 15e61ab93e7d5807e97c04cc2455644cb75a59f9cfbf29407c69ebbeb5559ee8\n- ContentLength: 171631537\n- LastModified: Fri, 25 Dec 2026 09:12:23 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/497140792",
@@ -14639,7 +14639,7 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-08-22T12:00:00Z",
-    "updated_at": "2026-12-27T15:17:54Z",
+    "updated_at": "2026-12-30T16:45:57Z",
     "published_at": "2026-12-25T09:10:20Z",
     "assets": [
       {
@@ -14673,15 +14673,15 @@
         "state": "uploaded",
         "size": 171627184,
         "digest": "sha256:9dd46678224b2f5da56b603017eb521e1457f0275fa165e130a5dbc7309a3c9d",
-        "download_count": 3,
+        "download_count": 6,
         "created_at": "2026-12-25T09:10:21Z",
         "updated_at": "2026-12-25T09:11:16Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.17/WeChatMac-3.6.0.17.dmg"
       },
       {
-        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/939662502",
-        "id": 939662502,
-        "node_id": "RA_kwDOWg9AZs44Ahym",
+        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/972846828",
+        "id": 972846828,
+        "node_id": "RA_kwDOWg9AZs45_Hbs",
         "name": "WeChatMac-3.6.0.17.dmg.sha256",
         "label": "",
         "uploader": {
@@ -14705,19 +14705,19 @@
           "user_view_type": "public",
           "site_admin": false
         },
-        "content_type": "text/plain; charset=utf-8",
+        "content_type": "application/octet-stream",
         "state": "uploaded",
         "size": 368,
-        "digest": "sha256:1487f90b59cd097bd619d15c262a311929b5d36460925dba452470ef72f2aa1b",
-        "download_count": 12,
-        "created_at": "2026-12-25T09:11:17Z",
-        "updated_at": "2026-12-25T09:11:17Z",
+        "digest": "sha256:ae1f959fd1a503e6157acfca451d3560bda54815535999ba6a478e643b268f3b",
+        "download_count": 2,
+        "created_at": "2026-12-30T16:45:56Z",
+        "updated_at": "2026-12-30T16:45:57Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.17/WeChatMac-3.6.0.17.dmg.sha256"
       }
     ],
     "tarball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/tarball/3.6.0.17",
     "zipball_url": "https://api.github.com/repos/gitsethub/WeChatVersions/zipball/3.6.0.17",
-    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 3.6.0.17\n- BuildVersion: 24160\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.17/WeChatMac-3.6.0.17.dmg\n- Md5: c77d5eb4b9b8a8046ec225858ba37386\n- Sha256: 9dd46678224b2f5da56b603017eb521e1457f0275fa165e130a5dbc7309a3c9d\n- ContentLength: 171627184\n- LastModified: Thu, 24 Dec 2026 09:49:49 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
+    "body": "WeChat for Mac automatic release\n\nDownload and integrity details are below.\n\nRelease details\n- DestVersion: 3.6.0.17\n- BuildVersion: 24160\n\nSource and checksums\n- DownloadFrom: https://github.com/gitsethub/WeChatVersions/releases/download/3.6.0.17/WeChatMac-3.6.0.17.dmg\n- Md5: c77d5eb4b9b8a8046ec225858ba37386\n- Sha256: 9dd46678224b2f5da56b603017eb521e1457f0275fa165e130a5dbc7309a3c9d\n- ContentLength: 171627184\n- LastModified: Fri, 25 Dec 2026 09:11:16 GMT\n\n推荐工具：[Mac应用克隆器](https://github.com/gitsethub/AppCloner/releases) ｜ Recommended: [AppCloner for Mac](https://github.com/gitsethub/AppCloner/releases)\n"
   },
   {
     "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/497134824",
@@ -14788,7 +14788,7 @@
         "state": "uploaded",
         "size": 172070577,
         "digest": "sha256:e75013e668d066dc61455db0c18e769f15c9348f195d39946cdaffba4fad0eb5",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:03:06Z",
         "updated_at": "2026-12-25T09:04:09Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.5.5.19/WeChatMac-3.5.5.19.dmg"
@@ -14824,7 +14824,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:c3de007be8b196ec81d4b89821d91d6a2bbb4f32032d6c0a4889c1ffbc20282c",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:42:53Z",
         "updated_at": "2026-12-30T16:42:53Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.5.5.19/WeChatMac-3.5.5.19.dmg.sha256"
@@ -14903,7 +14903,7 @@
         "state": "uploaded",
         "size": 172039561,
         "digest": "sha256:a563a21f9d24fdf7c3fc12f736bfd7666ba9bdd7015d2a7165f03962ec33c92a",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:02:10Z",
         "updated_at": "2026-12-25T09:03:02Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.5.5.18/WeChatMac-3.5.5.18.dmg"
@@ -14939,7 +14939,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:70e7fc9710878a2ae3dce7ac7aa80f11ef885cd2041fe7539fa9c0d5b13cfebe",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:43:08Z",
         "updated_at": "2026-12-30T16:43:09Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.5.5.18/WeChatMac-3.5.5.18.dmg.sha256"
@@ -15018,7 +15018,7 @@
         "state": "uploaded",
         "size": 172014505,
         "digest": "sha256:95d602501a91dee340ff4d9504b3cef256db4ab7a7036ffd79f4609944155150",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-25T09:01:11Z",
         "updated_at": "2026-12-25T09:02:05Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.5.5.17/WeChatMac-3.5.5.17.dmg"
@@ -15054,7 +15054,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:288ab8707844226088dc82c94d3e2f870b5021e3949d11b682a664438d4868e4",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:43:13Z",
         "updated_at": "2026-12-30T16:43:13Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.5.5.17/WeChatMac-3.5.5.17.dmg.sha256"
@@ -15169,7 +15169,7 @@
         "state": "uploaded",
         "size": 327,
         "digest": "sha256:bf0aeea826f7e3dbbb92f1633858905a68a2d4ba637edea480ec9ae88ad7cc2f",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:43:17Z",
         "updated_at": "2026-12-30T16:43:18Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.4.1.17/WeChatMac-3.4.1.17.dmg.sha256"
@@ -15248,7 +15248,7 @@
         "state": "uploaded",
         "size": 141830090,
         "digest": "sha256:839a218d9a50d6b5f55034d31ed65677edae649b7cd3f4073a969ed240687881",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-27T13:28:00Z",
         "updated_at": "2026-12-27T13:30:30Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.2.0.19/WeChatMac-3.2.0.19.dmg"
@@ -15284,7 +15284,7 @@
         "state": "uploaded",
         "size": 368,
         "digest": "sha256:8e6191a30186518da3daa18f61b464c484e1bc7d2197d2321ec9f5c60fca2e78",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:43:27Z",
         "updated_at": "2026-12-30T16:43:28Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/3.2.0.19/WeChatMac-3.2.0.19.dmg.sha256"
@@ -15363,7 +15363,7 @@
         "state": "uploaded",
         "size": 60866860,
         "digest": "sha256:c4cc47624a7cb010d0dc94dbee1951ed83b688c85f5822bbb9a4b8436824ddb5",
-        "download_count": 14,
+        "download_count": 16,
         "created_at": "2026-12-27T13:27:41Z",
         "updated_at": "2026-12-27T13:29:08Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.6.1.19/WeChatMac-2.6.1.19.dmg"
@@ -15399,7 +15399,7 @@
         "state": "uploaded",
         "size": 367,
         "digest": "sha256:913431434d1c89bc442bf600b0070de0b005e4853d8199ffc99856f96888421f",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:43:33Z",
         "updated_at": "2026-12-30T16:43:34Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.6.1.19/WeChatMac-2.6.1.19.dmg.sha256"
@@ -15514,7 +15514,7 @@
         "state": "uploaded",
         "size": 327,
         "digest": "sha256:8f760f69d04ffa1abff1a570b8c0ffc1b7a440d81c7b02ba8c44db736ec167cd",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:43:32Z",
         "updated_at": "2026-12-30T16:43:33Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.31.22/WeChatMac-2.3.31.22.dmg.sha256"
@@ -15559,45 +15559,9 @@
     "immutable": false,
     "prerelease": false,
     "created_at": "2026-08-14T12:00:00Z",
-    "updated_at": "2026-12-30T16:43:57Z",
+    "updated_at": "2026-12-31T10:02:07Z",
     "published_at": "2026-12-27T13:27:27Z",
     "assets": [
-      {
-        "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/953552236",
-        "id": 953552236,
-        "node_id": "RA_kwDOWg9AZs441g1s",
-        "name": "WeChatMac-2.3.26.18.dmg",
-        "label": "",
-        "uploader": {
-          "login": "gitsethub",
-          "id": 75156883,
-          "node_id": "MDQ6VXNlcjc1MTU2ODgz",
-          "avatar_url": "https://avatars.githubusercontent.com/u/75156883?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/gitsethub",
-          "html_url": "https://github.com/gitsethub",
-          "followers_url": "https://api.github.com/users/gitsethub/followers",
-          "following_url": "https://api.github.com/users/gitsethub/following{/other_user}",
-          "gists_url": "https://api.github.com/users/gitsethub/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/gitsethub/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/gitsethub/subscriptions",
-          "organizations_url": "https://api.github.com/users/gitsethub/orgs",
-          "repos_url": "https://api.github.com/users/gitsethub/repos",
-          "events_url": "https://api.github.com/users/gitsethub/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/gitsethub/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "content_type": "application/octet-stream",
-        "state": "uploaded",
-        "size": 26129309,
-        "digest": "sha256:7de81795f4715664170014b90146dbf045e9ef0fdae7655f4855d72e3290947d",
-        "download_count": 5,
-        "created_at": "2026-12-27T17:39:32Z",
-        "updated_at": "2026-12-27T17:40:03Z",
-        "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.26.18/WeChatMac-2.3.26.18.dmg"
-      },
       {
         "url": "https://api.github.com/repos/gitsethub/WeChatVersions/releases/assets/972837377",
         "id": 972837377,
@@ -15629,7 +15593,7 @@
         "state": "uploaded",
         "size": 370,
         "digest": "sha256:0fc1ac866283d8be183986f34760ba4d6a2174ea2f1267141edbbf3e3ce992fb",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:43:57Z",
         "updated_at": "2026-12-30T16:43:57Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.26.18/WeChatMac-2.3.26.18.dmg.sha256"
@@ -15708,7 +15672,7 @@
         "state": "uploaded",
         "size": 25164312,
         "digest": "sha256:23bc1b7b49d90d9d1802ac0259201c51543050a2afd2ee63173c2b0e170417f0",
-        "download_count": 3,
+        "download_count": 5,
         "created_at": "2026-12-27T13:27:25Z",
         "updated_at": "2026-12-27T13:27:39Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.24.17/WeChatMac-2.3.24.17.dmg"
@@ -15744,7 +15708,7 @@
         "state": "uploaded",
         "size": 370,
         "digest": "sha256:e9eaa5b40458d7e9351e698045f7afc44dfce0a2b41e13d1d8d9efdeb4776a5c",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:44:31Z",
         "updated_at": "2026-12-30T16:44:31Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.24.17/WeChatMac-2.3.24.17.dmg.sha256"
@@ -15859,7 +15823,7 @@
         "state": "uploaded",
         "size": 328,
         "digest": "sha256:835df3ec1cc3d594bdb24cba6358c2e723d893c2bd0bffd8fc4ce9e8818c2e2b",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:44:00Z",
         "updated_at": "2026-12-30T16:44:00Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.20.18/WeChatMac-2.3.20.18.dmg.sha256"
@@ -15974,7 +15938,7 @@
         "state": "uploaded",
         "size": 327,
         "digest": "sha256:39fdf086d8effb31275c76c100bc67abc22bb00a582fd39d51b5abf9fa0ff458",
-        "download_count": 0,
+        "download_count": 3,
         "created_at": "2026-12-30T16:44:28Z",
         "updated_at": "2026-12-30T16:44:29Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.16.17/WeChatMac-2.3.16.17.dmg.sha256"
@@ -16089,7 +16053,7 @@
         "state": "uploaded",
         "size": 331,
         "digest": "sha256:bf82d9240a49e4b266d1be63b971f0afa0267b4370d055acc1a9e8a87b668b84",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:44:28Z",
         "updated_at": "2026-12-30T16:44:30Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/2.3.0.4/WeChatMac-2.3.0.4.dmg.sha256"
@@ -16204,7 +16168,7 @@
         "state": "uploaded",
         "size": 310,
         "digest": "sha256:92e0cd8940b50068df3a6172172f4765aa5c590b657e75873ca996426c0e478e",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:44:46Z",
         "updated_at": "2026-12-30T16:44:46Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/1.0.0.4/WeChatMac-1.0.0.4.dmg.sha256"
@@ -16319,7 +16283,7 @@
         "state": "uploaded",
         "size": 302,
         "digest": "sha256:817831f9b12460cfc199a27e0caf235d6b1024c3877368a69ae71b192181de3c",
-        "download_count": 0,
+        "download_count": 2,
         "created_at": "2026-12-30T16:44:48Z",
         "updated_at": "2026-12-30T16:44:48Z",
         "browser_download_url": "https://github.com/gitsethub/WeChatVersions/releases/download/1.0.0.3/WeChatMac-1.0.0.3.dmg.sha256"
